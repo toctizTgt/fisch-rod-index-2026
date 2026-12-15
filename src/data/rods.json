@@ -1,0 +1,4940 @@
+[
+  {
+    "id": "astraeus-serenade",
+    "name": "Astraeus Serenade",
+    "category": "Endgame Limited",
+    "obtainability": {
+      "status": "Limited",
+      "method": "Hoàn thành chuỗi nhiệm vụ ẩn của NPC Astraeus trong Astraeus' Void (50,000,000 C$, yêu cầu Level 1000). Đã đóng Limited (Unobtainable).",
+      "levelRequirement": 1000,
+      "wishEligible": true,
+      "wishNote": "Ứng viên Santa's Wish hạng S+ toàn diện nhất. Không bị blacklist; mở khóa ngay cần Limited không thể cày lại. Lưu ý: bản Wish giữ nguyên chỉ số & Mastery (mất quyền sở hữu skin OG nếu có)."
+    },
+    "stats": {
+      "lureSpeed": "100%",
+      "luck": "300%",
+      "control": 0.3,
+      "resilience": "20%",
+      "maxKg": "inf",
+      "lineDistance": "250m",
+      "durability": 100,
+      "specialFlags": [
+        "Lava",
+        "Disturbance +1",
+        "Progress Speed +50%",
+        "Custom UI",
+        "Instrument Rod"
+      ]
+    },
+    "passives": [
+      "+50% Progress Speed vĩnh viễn trên mọi loại cá (không cần kích hoạt điều kiện).",
+      "10% cơ hội lấp đầy thanh tiến độ ngay lập tức (Instant Catch) khi bắt đầu kéo.",
+      "Flurry of Stars: Mỗi 2.25–10 giây kích hoạt mưa sao băng trong 2.25 giây (10 sao rơi, tốc độ tăng dần từ 0.5s xuống 0.1s/sao), mỗi sao cộng +3% Progress (tổng +30% Progress).",
+      "Trong thời tiết Starfall: rơi thêm 6 sao phụ (+18% Progress bổ sung, tổng +48% Progress mỗi đợt).",
+      "Hệ thống 5 đột biến thiên văn: 18% Astraeus (9.6×), 13% Serene (8.5×), 11% Breezed (8.6×), 11% Nova (6×), 11% Celestial (4×)."
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Có hệ thống Rod Mastery hoàn chỉnh (mở ở Lv 1000), bổ sung nâng cấp chỉ số/hiệu ứng và skin phần thưởng cho người chơi gắn bó lâu dài.",
+      "skins": [
+        "Mastery Skin (Astraeus Serenade)"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Astraeus",
+        "multiplier": 9.6,
+        "chance": "18%"
+      },
+      {
+        "name": "Breezed",
+        "multiplier": 8.6,
+        "chance": "11%"
+      },
+      {
+        "name": "Serene",
+        "multiplier": 8.5,
+        "chance": "13%"
+      },
+      {
+        "name": "Nova",
+        "multiplier": 6.0,
+        "chance": "11%"
+      },
+      {
+        "name": "Celestial",
+        "multiplier": 4.0,
+        "chance": "11%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Starforged Spirit + Sanctified (Keeperbound)",
+        "Piercing + Overclocked"
+      ],
+      "moneyEvent": [
+        "Sea Overlord + Sea Prince",
+        "Starforged Spirit + Greed"
+      ],
+      "afkMacro": [
+        "Mystical + Resilient",
+        "Steady + Sea Prince"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Celestial Observatory / Cosmic Serenade Instrument",
+      "visualStyleTags": [
+        "Clean Silhouette",
+        "Custom UI",
+        "Custom Animation",
+        "Starfall VFX"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Phom dáng thanh thoát mang hơi hướng nhạc cụ thiên văn cổ điển, bảng màu hổ phách (#ff8c00) phối tím đêm (#6600ff) có tiết chế. VFX sao rơi gọn gàng theo nhịp, Custom UI sắc nét không che khuất thanh kéo."
+    },
+    "scores": {
+      "bossHunt": 8.6,
+      "moneyEvent": 8.7,
+      "afkMacro": 9.4,
+      "aesthetics": 9.3,
+      "wishValue": 9.6,
+      "overall": 8.9,
+      "tier": "S+"
+    },
+    "communityVerdict": {
+      "approvalRating": "9.4/10",
+      "pros": [
+        "Thanh Control 0.3 (rộng 60% minigame) cực kỳ nhàn cho cả kéo tay lẫn treo macro dài giờ.",
+        "+50% Progress Speed + Flurry of Stars (+30% đến +48% Progress) + 10% Instant Catch giúp kéo mượt gần như mọi loại cá.",
+        "Tổng tỉ lệ đột biến 64% với 3 đột biến trên 8.5× (Astraeus 9.6×, Breezed 8.6×, Serene 8.5×).",
+        "Durability 100 câu được cả vùng Lava (Roslit Volcano, Scoria Reach)."
+      ],
+      "cons": [
+        "Resilience gốc 20% ở mức trung bình — gặp cá Hunt giật mạnh cần thêm mồi hoặc Enchant tăng Resilience.",
+        "Không có Forced Progress Speed chuyên dụng nên đục cá khóa tốc độ nặng (-85%/-90%) chậm hơn Halibut Harpoon hay Masterline.",
+        "Không thể cày lại tự nhiên sau khi đóng Limited."
+      ],
+      "summary": "Trên r/FischRoblox, Astraeus Serenade được mệnh danh là cây cần 'không có điểm yếu chí mạng' — lựa chọn số 1 để chốt cặp Santa's Wish nếu bạn muốn 1 cây vừa đẹp có gu vừa cắm AFK/all-rounder cực khỏe."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Astraeus_Serenade",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/astraeus-serenade.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/a/ae/Astraeus_Serenade.png",
+      "youtubeVideoId": "k9ANJfGe4Ds",
+      "youtubeTitle": "Showcasing Reworked Astraeus Serenade in Fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "polaris-serenade",
+    "name": "Polaris Serenade",
+    "category": "Endgame Limited",
+    "obtainability": {
+      "status": "Limited",
+      "method": "Nhiệm vụ của NPC Nick tại Underground Music Venue (50,000,000 C$, yêu cầu Level 1000, ra mắt v1.39.0). Đã đóng Limited.",
+      "levelRequirement": 1000,
+      "wishEligible": true,
+      "wishNote": "Cực kỳ đáng giá cho vé Santa's Wish nếu ưu tiên AFK/Macro số 1 game và độ hiếm Limited lâu năm. Không bị blacklist."
+    },
+    "stats": {
+      "lureSpeed": "100%",
+      "luck": "300%",
+      "control": 0.4,
+      "resilience": "40%",
+      "maxKg": "inf",
+      "lineDistance": "250m",
+      "durability": 100,
+      "specialFlags": [
+        "Lava",
+        "Disturbance +5",
+        "Progress Speed +30%",
+        "Custom UI",
+        "Custom Ability",
+        "Instrument Rod"
+      ]
+    },
+    "passives": [
+      "+30% Progress Speed ổn định trên mọi lượt câu.",
+      "10% cơ hội tặng ngay +75% Progress ở đầu minigame (đã được buff từ 4% lên 10% ở bản v2.05.0).",
+      "25% cơ hội áp đột biến Serene (8.5×) (buff từ 18% lên 25% ở v2.05.0).",
+      "Mỗi 72 giây tự động tặng 1 con cá mang đột biến Quiet (3×) kèm +3% cơ hội Shiny/Sparkling; mỗi lần Perfect Catch giảm thời gian chờ đi 24 giây."
+    ],
+    "mastery": {
+      "hasMastery": false,
+      "summary": "Chưa có nhánh Rod Mastery riêng tính đến bản v2.14.2; bù lại đã được buff mạnh chỉ số & thêm Animation ở v2.05–v2.09.",
+      "skins": []
+    },
+    "mutations": [
+      {
+        "name": "Serene",
+        "multiplier": 8.5,
+        "chance": "25%"
+      },
+      {
+        "name": "Quiet (Passive Fish)",
+        "multiplier": 3.0,
+        "chance": "Every 72s (-24s/Perfect)"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Overclocked + Piercing",
+        "Starforged Spirit + Sanctified"
+      ],
+      "moneyEvent": [
+        "Sea Overlord + Sea Prince",
+        "Blessed Song + Greed"
+      ],
+      "afkMacro": [
+        "Sea Overlord + Immortal",
+        "Steady + Sea Prince"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Nordic Starlight Harp / Celestial Serenade",
+      "visualStyleTags": [
+        "Clean Silhouette",
+        "Custom UI",
+        "Custom Animation",
+        "Custom Ability VFX"
+      ],
+      "slopRisk": "None",
+      "aestheticNotes": "Biểu tượng thẩm mỹ lâu đời của dòng nhạc cụ: tông xanh lam băng thiên cực tinh khiết (#7373ff), đường nét sắc sảo, VFX dịu mắt không hề bị rối hay chói."
+    },
+    "scores": {
+      "bossHunt": 7.6,
+      "moneyEvent": 8.2,
+      "afkMacro": 9.8,
+      "aesthetics": 9.2,
+      "wishValue": 9.3,
+      "overall": 8.5,
+      "tier": "S+"
+    },
+    "communityVerdict": {
+      "approvalRating": "9.3/10",
+      "pros": [
+        "Control 0.4 (thanh kéo chiếm 70% minigame) kết hợp Resilience 40% — ông vua AFK/Macro dễ dùng nhất Fisch.",
+        "Bản v2.05.0 buff lớn: Serene lên 25%, tỉ lệ +75% khởi đầu lên 10%, thêm Durability 100 (câu Lava) và Disturbance +5.",
+        "Cá tặng định kỳ mỗi 72s (rút còn ~24s khi Perfect Catch liên tục) giúp farm cực nhàn.",
+        "Thiết kế cực sạch, sang, không lỗi thời qua nhiều phiên bản."
+      ],
+      "cons": [
+        "Thiếu Forced Progress Speed và cơ chế stun/slash chủ động nên yếu hơn Astraeus hay Halibut khi đối đầu Boss khóa tốc độ.",
+        "Chỉ có 1 đột biến chính (Serene 8.5×) nên trần C$/giờ thua các cần 11×–12× như Black Fairy hay Halibut.",
+        "Chưa có Rod Mastery."
+      ],
+      "summary": "Lựa chọn tối thượng cho người thích treo máy, câu nhàn hoặc sưu tầm di sản đẹp. Nếu cần vừa AFK vừa kéo Boss tốt hơn một chút, Astraeus Serenade nhỉnh hơn; nhưng riêng độ sướng tay và Control 0.4 thì Polaris vô đối."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Polaris_Serenade",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/polaris-serenade.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/9/9e/Polaris_Serenade.png",
+      "youtubeVideoId": "x1RA1PVsGmk",
+      "youtubeTitle": "fisch: the polaris serenade rod experience (kinda)",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "black-fairy",
+    "name": "Black Fairy",
+    "category": "Endgame Limited",
+    "obtainability": {
+      "status": "Limited",
+      "method": "Hoàn thành chuỗi nhiệm vụ của Draven tại Underground Music Venue (53,000,000 C$, ra mắt v2.08.0). Vừa bị đóng Limited (Unobtainable) ở bản v2.14.0.",
+      "levelRequirement": 0,
+      "wishEligible": true,
+      "wishNote": "Cực kỳ lời khi Wish ở Fischmas 3: vừa mới đóng ở v2.14.0, bỏ qua 53M C$ + chuỗi quest Underground Music Venue, không khóa Level mở khóa gốc (Mastery yêu cầu Lv 650)."
+    },
+    "stats": {
+      "lureSpeed": "188%",
+      "luck": "288%",
+      "control": 0.08,
+      "resilience": "28%",
+      "maxKg": "inf",
+      "lineDistance": "1000m",
+      "durability": 200,
+      "specialFlags": [
+        "Lava",
+        "Noxious",
+        "Brine",
+        "Disturbance +3",
+        "Progress Speed +34%",
+        "Forced Progress +16%",
+        "Custom UI",
+        "Instrument Rod"
+      ]
+    },
+    "passives": [
+      "+65% Fish Weight vĩnh viễn, +34% Progress Speed và +16% Forced Progress Speed.",
+      "3 đột biến cao cấp: 30% Guiltbound (6×), 25% Otherworldly (8×), 20% Purgatorial (11.2×) — tổng 75% đột biến.",
+      "Release Souls: 45% cơ hội con cá thả 1–4 'Souls' khi kéo, mỗi Soul thưởng thêm +25% giá trị C$ của cá (cá Purgatorial chắc chắn thả đủ 4 Souls = x2 tiền trực tiếp!).",
+      "Soul Judgement (mỗi 5–8s): Căn nhấn phím Special Action vào tâm để nhận +55% Progress, Stun cá 4 giây và 13% ghi đè đột biến thành Purgatorial (11.2×); bấm trượt tâm vẫn nhận +10% Progress."
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở ở Lv 650 (ra mắt v2.12.0): cho phép Soul Judgement kích hoạt ngay đầu lượt kéo (+25% nhịp đục boss) và mở khóa skin The Executioner + danh hiệu -Red Testament-.",
+      "skins": [
+        "The Executioner"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Purgatorial",
+        "multiplier": 11.2,
+        "chance": "20% (+13% overwrite)"
+      },
+      {
+        "name": "Otherworldly",
+        "multiplier": 8.0,
+        "chance": "25%"
+      },
+      {
+        "name": "Guiltbound",
+        "multiplier": 6.0,
+        "chance": "30%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Starforged Spirit + Sanctified",
+        "Herculean + Overclocked"
+      ],
+      "moneyEvent": [
+        "Sea Overlord + Sea Prince",
+        "Magnitude Might + Greed"
+      ],
+      "afkMacro": [
+        "Herculean + Mystical (chỉ giảm khó kéo tay, không tối ưu AFK)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Silent Hill Gothic / Baroque Requiem Blade-Instrument",
+      "visualStyleTags": [
+        "Gothic Elegance",
+        "Custom UI",
+        "Custom Animation",
+        "Restrained Crimson-Obsidian"
+      ],
+      "slopRisk": "None",
+      "aestheticNotes": "Một trong những cây cần có gu thẩm mỹ đỉnh cao nhất Fisch 2026: cảm hứng Gothic tối giản u ám (Silent Hill), dải màu đen-đỏ huyết tiết chế, thanh Soul Judgement UI sắc lạnh và skin Mastery The Executioner cực chất."
+    },
+    "scores": {
+      "bossHunt": 9.3,
+      "moneyEvent": 9.4,
+      "afkMacro": 4.8,
+      "aesthetics": 9.5,
+      "wishValue": 9.5,
+      "overall": 8.3,
+      "tier": "S"
+    },
+    "communityVerdict": {
+      "approvalRating": "9.1/10",
+      "pros": [
+        "Soul Judgement +55% Progress & Stun 4 giây + 16% Forced Progress Speed nghiền nát cá Boss/Hunt cực nhanh.",
+        "Combo +65% cân nặng + 11.2× Purgatorial + 4 Souls (+100% giá trị) tạo ra lượng C$ khổng lồ mỗi con cá.",
+        "Durability 200 câu được mọi loại dung dịch (Lava, Brine, Noxious), dây 1000m, vừa có Mastery cực mạnh ở v2.12.0.",
+        "Thẩm mỹ Gothic đỉnh cao, hoàn toàn không bị hiệu ứng cầu vồng rẻ tiền."
+      ],
+      "cons": [
+        "Vừa bị nerf Control nặng ở v2.12.0 (từ 0.18 xuống chỉ còn 0.08) khiến việc kéo tay đòi hỏi tập trung hơn.",
+        "Cơ chế nhấn phím căn tâm Soul Judgement làm nó không thân thiện với treo máy AFK/Macro.",
+        "Vừa đóng Limited ở v2.14.0 nên chỉ còn trông chờ vào Santa's Wish."
+      ],
+      "summary": "Sát thủ toàn diện cho người chơi kéo tay: mạnh điên đảo ở cả Boss lẫn C$, đẹp chuẩn gu Gothic. Nhược điểm duy nhất là Control 0.08 sau đợt nerf v2.12.0 và cần thao tác QTE nên không hợp macro."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Black_Fairy",
+      "https://fischipedia.org/wiki/Version_2.14.0"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/black-fairy.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/3/33/Black_Fairy.png",
+      "youtubeVideoId": "XvFx7Qhb9GA",
+      "youtubeTitle": "SHOWCASING EVERYTHING ABOUT THE BLACK FAIRY ROD!  #fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "halibut-harpoon",
+    "name": "Halibut Harpoon",
+    "category": "Endgame Limited",
+    "obtainability": {
+      "status": "Limited",
+      "method": "Hoàn thành chuỗi quest cực dài của Dr. Monty tại The Deep (50,000,000 C$, yêu cầu Level 1000, ra mắt v1.97.0). Vừa đóng Limited (Unobtainable) ở bản v2.14.0.",
+      "levelRequirement": 1000,
+      "wishEligible": true,
+      "wishNote": "Ứng viên Santa's Wish #1 về sức mạnh thực chiến (Meta Boss + Farm C$). Vừa đóng Limited ở v2.14.0, bỏ qua chuỗi grind Dr. Monty khét tiếng tốn hàng chục giờ + 50M C$."
+    },
+    "stats": {
+      "lureSpeed": "132%",
+      "luck": "288%",
+      "control": 0.1,
+      "resilience": "56%",
+      "maxKg": "inf",
+      "lineDistance": "150m",
+      "durability": 200,
+      "specialFlags": [
+        "Lava",
+        "Noxious",
+        "Brine",
+        "Harpoon Gun Mode (Q)",
+        "Custom UI",
+        "Custom Ability",
+        "Bait Scaling"
+      ]
+    },
+    "passives": [
+      "+20% Fish Weight gốc, 10% Bait Preservation, bấm Q chuyển đổi thành Súng Bắn Lao (Harpoon Gun).",
+      "Homing Harpoons: Mỗi 5 giây (và lúc mới kéo) bắn 15–35 mũi lao tự dẫn hướng vào minigame; mỗi mũi trúng trong thanh Control cộng +1% Progress (5% crit thành +2%).",
+      "Trúng đủ 15 mũi lao tự động nhân 1.7× Final Fish Weight (cộng dồn cực khủng vào tiền bán cá).",
+      "3 đột biến đáy sâu: 20% Hadal (11×, thêm +10% ghi đè khi Perfect Catch), 20% Thalassic (9×), 20% Bathyal (7×).",
+      "Khuếch đại theo độ hiếm Mồi (Bait Scaling): Rare = 1.25× Final Weight; Legendary = +10% Royal (9.4×); Mythical = +15% nhân đôi cá Bathyal (7×); Exotic/Secret = +1% Progress mỗi mũi lao trên cá Progress-Locked!"
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở ở Lv 1000: mở khóa khả năng sử dụng mồi Limited & Special cho hệ thống Bait Scaling (biến cây cần thành quái vật instant-catch Boss) + skin Flak Krakenling.",
+      "skins": [
+        "Flak Krakenling",
+        "Fine Offering",
+        "Glacia's Whisper"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Hadal",
+        "multiplier": 11.0,
+        "chance": "20% (+10% Perfect overwrite)"
+      },
+      {
+        "name": "Royal (Legendary Bait)",
+        "multiplier": 9.4,
+        "chance": "10%"
+      },
+      {
+        "name": "Thalassic",
+        "multiplier": 9.0,
+        "chance": "20%"
+      },
+      {
+        "name": "Bathyal",
+        "multiplier": 7.0,
+        "chance": "20%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Starforged Spirit + Sanctified",
+        "Herculean + Overclocked"
+      ],
+      "moneyEvent": [
+        "Greed + Sea Prince",
+        "Sea Overlord + Sea Prince"
+      ],
+      "afkMacro": [
+        "Herculean + Resilient"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Deep-Sea Industrial Harpoon Gun / Abyssal Whaler",
+      "visualStyleTags": [
+        "Mechanical Silhouette",
+        "Transformable (Q)",
+        "Custom UI",
+        "Tactile VFX"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Ngoại hình cơ khí hàng hải đầy cá tính, khác biệt hoàn toàn với đám gậy phép phát sáng. Hoạt ảnh biến hình súng bắn lao (Q) cùng các loạt lao định vị rất có lực và thực dụng."
+    },
+    "scores": {
+      "bossHunt": 9.7,
+      "moneyEvent": 9.8,
+      "afkMacro": 6.6,
+      "aesthetics": 8.6,
+      "wishValue": 9.9,
+      "overall": 8.9,
+      "tier": "S+"
+    },
+    "communityVerdict": {
+      "approvalRating": "9.7/10",
+      "pros": [
+        "Ông hoàng kiếm tiền C$ & đục cá Hunt/Boss cuối 2026 — vượt cả Masterline ở khoản nhân cân nặng cuối (1.7× + 1.25× Rare Bait) vì không bị trần size 2.25×.",
+        "Khi hoàn thành Mastery + lắp mồi Exotic/Special, loạt lao tự dẫn gần như xử lý tức thì cá khóa tiến độ.",
+        "Resilience 56% và Durability 200 (Lava/Brine/Noxious) cực kỳ lì đòn ở mọi vùng biển Endgame.",
+        "Vừa đóng Limited ở v2.14.0 nên giá trị vé Santa's Wish đạt mức tối đa."
+      ],
+      "cons": [
+        "Control gốc 0.1 khá hẹp, cần Enchant Herculean hoặc kỹ năng giữ cá + điểm rơi mũi lao trong thanh.",
+        "Phụ thuộc vào nguồn mồi hiếm (Rare/Mythical/Exotic) để phát huy 100% sức mạnh.",
+        "Treo AFK không tối ưu bằng Polaris/Astraeus do phải đón dấu chấm than mũi lao."
+      ],
+      "summary": "Đồng thuận áp đảo trên r/FischRoblox: nếu bạn chỉ được Wish 1 cây duy nhất vì sức mạnh thuần túy (Boss + C$), Halibut Harpoon là câu trả lời số 1 không cần bàn cãi."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Halibut_Harpoon",
+      "https://fischipedia.org/wiki/Version_2.14.0"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/halibut-harpoon.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/9/98/Halibut_Harpoon.png",
+      "youtubeVideoId": "ryhkaBT0zD0",
+      "youtubeTitle": "HALIBUT HARPOON SHOWCASE!  #fisch #roblox #robloxfisch #viral #gaming #robloxedit",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "oppressor",
+    "name": "Oppressor",
+    "category": "Endgame Limited",
+    "obtainability": {
+      "status": "Limited",
+      "method": "Hoàn thành chuỗi nhiệm vụ của Tormentor tại Underground Music Venue (70,000,000 C$, ra mắt v2.08.0). Hiện đã đóng Limited (Unobtainable).",
+      "levelRequirement": 0,
+      "wishEligible": true,
+      "wishNote": "Giá trị Wish rất cao cho người chơi kỹ năng tốt (bỏ qua 70M C$ — đắt nhất nhóm UMV), nhưng cần cân nhắc vì cơ chế Parry cực khắc nghiệt nếu mạng lag."
+    },
+    "stats": {
+      "lureSpeed": "300%",
+      "luck": "310%",
+      "control": 0.1,
+      "resilience": "35%",
+      "maxKg": "inf",
+      "lineDistance": "5000m",
+      "durability": 200,
+      "specialFlags": [
+        "Lava",
+        "Noxious",
+        "Brine",
+        "Disturbance +5",
+        "Progress Speed +45%",
+        "Forced Progress +10%",
+        "Parry Mechanic",
+        "Custom UI"
+      ]
+    },
+    "passives": [
+      "+65% Fish Weight, +45% Progress Speed, +10% Forced Progress Speed, 1.3× tốc độ di chuyển thanh Control.",
+      "20% mỗi giây chém +10% Progress và Stun cá 1.5 giây (mỗi nhát chém giảm -0.005 Control trong lượt kéo).",
+      "Parry Projectile (đầu lượt & mỗi 8–15s): Giữ thanh Control tại điểm rơi và nhấn Shift để đỡ đòn (+25% Progress), sau đó đỡ đòn bật lại lần 2 (+10% Progress). Đỡ trượt bị phạt: ×0.85 Control, ×0.88 Progress và Stun thanh kéo 2 giây!",
+      "Chuỗi 3 lượt không trượt Parry nào: lượt thứ 4 tự động nhận dần +100% Progress.",
+      "Không trượt Parry mở khóa pool đột biến: 40% Suppression (7×), 25% Despotism (8.9×), 20% Oppressed (11.2×). Perfect Catch có 50% gọi 2 bóng ma hỗ trợ chém + tặng cá Suppression."
+    ],
+    "mastery": {
+      "hasMastery": false,
+      "summary": "Chưa có Rod Mastery riêng (đã có các skin cao cấp như Kurohane và Hook of the Lamb).",
+      "skins": [
+        "Kurohane",
+        "Hook of the Lamb"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Oppressed",
+        "multiplier": 11.2,
+        "chance": "20% (No missed parry)"
+      },
+      {
+        "name": "Despotism",
+        "multiplier": 8.9,
+        "chance": "25% (No missed parry)"
+      },
+      {
+        "name": "Suppression",
+        "multiplier": 7.0,
+        "chance": "40% (No missed parry)"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Starforged Spirit + Sanctified",
+        "Herculean + Overclocked"
+      ],
+      "moneyEvent": [
+        "Sea Overlord + Sea Prince",
+        "Magnitude Might + Greed"
+      ],
+      "afkMacro": [
+        "Không khuyến nghị cho AFK (Parry trượt sẽ tự stun thanh kéo)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Abyssal Executioner / Dark Ultrakill Parry Blade",
+      "visualStyleTags": [
+        "Sharp Silhouette",
+        "Custom UI",
+        "Custom Animation",
+        "Dynamic Parry VFX"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Ngoại hình vũ khí áp chế mạnh mẽ, sắc lạnh với hiệu ứng Parry phản đòn giàu tính hành động và skin Kurohane rất được cộng đồng ưa chuộng."
+    },
+    "scores": {
+      "bossHunt": 9.4,
+      "moneyEvent": 9.2,
+      "afkMacro": 2.2,
+      "aesthetics": 8.7,
+      "wishValue": 8.9,
+      "overall": 7.6,
+      "tier": "S"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.6/10",
+      "pros": [
+        "Lure 300%, Luck 310%, +65% Fish Weight, Durability 200, dây câu 5000m — thông số nền khủng khiếp.",
+        "Nếu giữ chuỗi Parry chuẩn, sức mạnh kéo Boss và lượng tiền (11.2× Oppressed + bóng ma dup cá) thuộc top 3 game.",
+        "Cảm giác chơi phấn khích nhất cho game thủ thích phản xạ chủ động."
+      ],
+      "cons": [
+        "Trượt Parry bị phạt cực nặng (mất tiến độ, thu hẹp Control, stun thanh 2s và mất pool đột biến).",
+        "Hoàn toàn không thể treo máy AFK/Macro.",
+        "Rất nhạy cảm với ping cao hoặc giật khung hình trên điện thoại."
+      ],
+      "summary": "Cần 'high risk, extreme reward' đúng nghĩa. Tuyệt vời nếu bạn chơi PC ping thấp thích cảm giác parry đục boss, nhưng nếu muốn farm nhàn hay chơi mobile thì Halibut/Astraeus vượt trội hơn hẳn."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Oppressor",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/oppressor.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/3/32/Oppressor.png",
+      "youtubeVideoId": "pj8O23YZ8Vc",
+      "youtubeTitle": "SHOWCASING EVERYTHING ABOUT THE OPPRESSOR ROD! #fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "d-r-e-d",
+    "name": "D.R.E.D.",
+    "category": "Endgame Limited",
+    "obtainability": {
+      "status": "Limited",
+      "method": "Hoàn thành chuỗi nhiệm vụ của Dr. Anton tại Underground Music Venue (ra mắt v2.08.0). Vừa bị đóng Limited (Unobtainable) ở bản v2.14.0.",
+      "levelRequirement": 0,
+      "wishEligible": true,
+      "wishNote": "Cực kỳ đáng cân nhắc cho Santa's Wish: vừa đóng ở v2.14.0, sở hữu 100% nhân đôi cá xuyên Passive-Block 3 duy nhất trong tầm giá/hiệu năng, không khóa Level."
+    },
+    "stats": {
+      "lureSpeed": "145%",
+      "luck": "255%",
+      "control": 0.22,
+      "resilience": "35%",
+      "maxKg": "inf",
+      "lineDistance": "300m",
+      "durability": 200,
+      "specialFlags": [
+        "Lava",
+        "Noxious",
+        "Brine",
+        "Disturbance +3",
+        "Progress Speed +30%",
+        "100% Dup (PB3 Bypass)",
+        "2.5x Rare Finds",
+        "Custom UI"
+      ]
+    },
+    "passives": [
+      "100% cơ hội nhân đôi trực tiếp con cá vừa bắt — xuyên qua cả Passive-Block Cấp 3!",
+      "+30% Progress Speed, 2.5× tỉ lệ Rare Finds và +150 Scavenging (buff ở v2.11.0).",
+      "Đột biến: 25% Reality-Torn (9.35×) và 40% Unstable (7× — buff từ 35% lên 40% ở v2.11.0).",
+      "Anomalous Transmit (30% đầu minigame): thả vật thể dị thường cộng +10% (Tire) đến +50% Progress (Grand Piano).",
+      "Quantum Entanglement (2 con cá cùng lúc trong minigame): giữ cả 2 con trên thanh nhận 1.2× Progress, mỗi 4s cộng +10% Progress, khóa cá 1s và tích 1 Charge; đủ 3 Charge kích OVERDRIVE! (+30% Progress & khóa cả 2 cá trong 3.33s). Chỉ giữ 1 con bị giảm còn 0.6× tốc độ."
+    ],
+    "mastery": {
+      "hasMastery": false,
+      "summary": "Chưa có Rod Mastery; vừa nhận đợt buff lớn ở v2.11.0 trước khi đóng Limited ở v2.14.0.",
+      "skins": []
+    },
+    "mutations": [
+      {
+        "name": "Reality-Torn",
+        "multiplier": 9.35,
+        "chance": "25%"
+      },
+      {
+        "name": "Unstable",
+        "multiplier": 7.0,
+        "chance": "40%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Starforged Spirit + Sanctified",
+        "Herculean + Overclocked"
+      ],
+      "moneyEvent": [
+        "Sea Overlord + Sea Prince",
+        "Blessed Song + Greed"
+      ],
+      "afkMacro": [
+        "Herculean + Mystical (hỗ trợ gom 2 cá Quantum)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Retro Sci-Fi Dimensional Research Device (Portal / SCP Vibe)",
+      "visualStyleTags": [
+        "Industrial Sci-Fi",
+        "Custom UI",
+        "Custom Animation",
+        "Anomalous VFX"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Ý tưởng thiết kế cực sáng tạo theo phong cách thiết bị nghiên cứu dị thường (có cả Fischpanion Cube và Grand Piano rơi xuống thanh kéo). Giao diện đo lường sắc nét, có cá tính riêng biệt."
+    },
+    "scores": {
+      "bossHunt": 8.4,
+      "moneyEvent": 9.5,
+      "afkMacro": 6.2,
+      "aesthetics": 8.8,
+      "wishValue": 9.3,
+      "overall": 8.3,
+      "tier": "S"
+    },
+    "communityVerdict": {
+      "approvalRating": "9.0/10",
+      "pros": [
+        "100% nhân đôi cá xuyên Passive-Block 3 giúp nhân đôi sản lượng cá sự kiện/hiếm và C$ một cách điên rồ.",
+        "Control 0.22 + Resilience 35% + Durability 200 cực kỳ dễ thở khi gom 2 con cá Quantum.",
+        "2.5× Rare Finds + 150 Scavenging cực bá để farm rương, di vật và vật phẩm sự kiện Fischmas 3."
+      ],
+      "cons": [
+        "Cơ chế 2 con cá song song (Quantum Entanglement) dễ khiến macro thông thường chỉ bắt 1 con (bị phạt 0.6× tốc độ).",
+        "Thiếu Forced Progress Speed nên kém cơ động hơn Halibut/Black Fairy trước các boss siêu khóa tốc độ."
+      ],
+      "summary": "Ngôi sao đang lên cực mạnh sau bản buff v2.11.0 và vừa khóa Limited ở v2.14.0. Nếu mục tiêu chính của bạn là farm sự kiện, cày tiền x2 sản lượng và săn Rare Finds thì D.R.E.D. thuộc nhóm top đầu đáng Wish nhất."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/D.R.E.D.",
+      "https://fischipedia.org/wiki/Version_2.14.0"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/d-r-e-d.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/2/21/D.R.E.D..png",
+      "youtubeVideoId": "3PCZqsq41vo",
+      "youtubeTitle": "The D.R.E.D Rod Is INSANE! #fisch #roblox",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "castbound",
+    "name": "Castbound",
+    "category": "Endgame Limited",
+    "obtainability": {
+      "status": "Limited",
+      "method": "Hoàn thành nhiệm vụ của The Guide tại Underground Music Venue (yêu cầu Level 1000, ra mắt v1.82.0). Đã đóng Limited (Unobtainable).",
+      "levelRequirement": 1000,
+      "wishEligible": true,
+      "wishNote": "Ứng viên Wish rất mạnh cho cả Boss lẫn C$: Lure Speed vô hạn (inf), Luck 390% top đầu game và cơ chế chém tăng tốc tới 0.1s/nhát."
+    },
+    "stats": {
+      "lureSpeed": "inf",
+      "luck": "390%",
+      "control": 0.14,
+      "resilience": "32%",
+      "maxKg": "inf",
+      "lineDistance": "130m",
+      "durability": 0,
+      "specialFlags": [
+        "Infinite Lure",
+        "Ramping Slashes (0.1s min)",
+        "50% Extra Fish (PB1 Bypass)",
+        "+15% XP",
+        "Custom UI"
+      ]
+    },
+    "passives": [
+      "Lure Speed vô hạn (cắn câu tức thì 0 giây) + Luck gốc 390% (cao thứ nhì chỉ sau Tryhard Rod) + +15% XP mọi loại cá.",
+      "Ramping Slashes: Mỗi 0.8 giây chém +5% Progress; sau mỗi nhát chém thời gian hồi giảm đi 0.1s xuống tối thiểu 0.1 giây/nhát (càng kéo lâu chém càng điên, phá cá máu trâu cực lẹ!).",
+      "50% cơ hội nhận thêm 1 con cá phụ (xuyên Passive-Block 1) với tỉ lệ chia đều 25% mỗi loại: Fury (11.7×), Energy (10.85×), Nebula (9.2×), Cosmos (8.55×)."
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở ở Lv 1000: phần thưởng chính là skin Copperbound cùng Prisma Lantern.",
+      "skins": [
+        "Copperbound",
+        "Burgerbound"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Fury (Bonus Fish)",
+        "multiplier": 11.7,
+        "chance": "12.5% eff."
+      },
+      {
+        "name": "Energy (Bonus Fish)",
+        "multiplier": 10.85,
+        "chance": "12.5% eff."
+      },
+      {
+        "name": "Nebula (Bonus Fish)",
+        "multiplier": 9.2,
+        "chance": "12.5% eff."
+      },
+      {
+        "name": "Cosmos (Bonus Fish)",
+        "multiplier": 8.55,
+        "chance": "12.5% eff."
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Magnitude Might + Sanctified",
+        "Herculean + Overclocked"
+      ],
+      "moneyEvent": [
+        "Sea Overlord + Sea Prince",
+        "Starforged Spirit + Greed"
+      ],
+      "afkMacro": [
+        "Herculean + Mystical"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Cursed Technique / JJK Shrine Slash Energy",
+      "visualStyleTags": [
+        "Anime Combat Motif",
+        "Custom UI",
+        "Custom Animation",
+        "Slash VFX"
+      ],
+      "slopRisk": "Medium",
+      "aestheticNotes": "Cảm hứng kỹ thuật chém nguyền rủa (cộng đồng hay gọi vui là 'Sukuna Rod'), nhát chém dày đặc tạo cảm giác uy lực nhưng VFX ở nhịp 0.1s có phần hơi dày mắt."
+    },
+    "scores": {
+      "bossHunt": 9.2,
+      "moneyEvent": 9.1,
+      "afkMacro": 7.6,
+      "aesthetics": 7.9,
+      "wishValue": 9.1,
+      "overall": 8.6,
+      "tier": "S+"
+    },
+    "communityVerdict": {
+      "approvalRating": "9.0/10",
+      "pros": [
+        "Luck 390% + Lure vô hạn giúp cắn câu tức thì và câu cá hiếm cực nhanh.",
+        "Cơ chế chém tăng tốc về 0.1s/nhát (+5% Progress) xuyên thủng các con cá kéo dài thời gian cực hiệu quả.",
+        "50% tặng thêm cá đột biến 8.55×–11.7× (xuyên PB1) kéo C$/giờ lên mức rất cao."
+      ],
+      "cons": [
+        "Không có Durability đặc biệt nên không câu được trong Lava/Brine/Noxious.",
+        "Đột biến khủng chỉ áp lên con cá phụ (50%) chứ không áp trực tiếp lên con cá chính.",
+        "Control 0.14 ở mức trung bình, cần Enchant hỗ trợ nếu muốn cắm AFK."
+      ],
+      "summary": "Cỗ máy cày tốc độ cao cực kỳ ổn định và dễ dùng hơn Oppressor rất nhiều. Là kèo Wish hạng A+/S+ nếu bạn thích lối chơi chém liên hoàn và Luck siêu cao."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Castbound",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/castbound.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/6/6f/Castbound.png",
+      "youtubeVideoId": "0kaCXMA_w90",
+      "youtubeTitle": "New Sukuna Rod? | Castbound  #roblox #fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "soulreaper",
+    "name": "SOULREAPER",
+    "category": "Endgame Limited",
+    "obtainability": {
+      "status": "Limited",
+      "method": "Hoàn thành chuỗi quest của NPC Reaper tại Underground Music Venue (yêu cầu Level 1000, ra mắt v1.82.0). Đã đóng Limited (Unobtainable).",
+      "levelRequirement": 1000,
+      "wishEligible": true,
+      "wishNote": "Lựa chọn Wish khá ổn cho fan lưỡi hái + cần cắn câu 0s có Durability >200, nhưng xét sức mạnh thuần túy thì xếp sau Halibut, Black Fairy và Astraeus."
+    },
+    "stats": {
+      "lureSpeed": "999.999%",
+      "luck": "288.88%",
+      "control": 0.177,
+      "resilience": "16.66%",
+      "maxKg": "inf",
+      "lineDistance": "999m",
+      "durability": ">200",
+      "specialFlags": [
+        "Lava",
+        "Noxious",
+        "Brine",
+        "Progress Speed +33%",
+        "Slash Stun",
+        "Weight +25%"
+      ]
+    },
+    "passives": [
+      "+25% Fish Weight gốc, +33% Progress Speed, +3% Shiny và +3% Sparkling.",
+      "50% cơ hội đột biến Paranormal (5×); nếu bắt cá Paranormal khi nội tại kích hoạt sẽ nhân 1.5× Final Fish Weight.",
+      "Slash Passive: 35% mỗi 0.5 giây chém +3% Progress và Stun cá 0.1 giây.",
+      "Mỗi 3–6 lượt câu kích hoạt hiệu ứng linh hồn tăng sức mạnh thu hoạch (nhân 1.5× cân nặng cuối với Paranormal)."
+    ],
+    "mastery": {
+      "hasMastery": false,
+      "summary": "Chưa có Rod Mastery; có các skin sưu tầm như POGOM và Elongated Rubber Ducky.",
+      "skins": [
+        "POGOM",
+        "Elongated Rubber Ducky"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Paranormal",
+        "multiplier": 5.0,
+        "chance": "50% (1.5x Final Weight synergy)"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Starforged Spirit + Sanctified",
+        "Overclocked + Resilient"
+      ],
+      "moneyEvent": [
+        "Sea Overlord + Sea Prince",
+        "Greed + Sea Prince"
+      ],
+      "afkMacro": [
+        "Mystical + Resilient",
+        "Herculean + Steady"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Spectral Grim Reaper Scythe",
+      "visualStyleTags": [
+        "Scythe Silhouette",
+        "Spectral VFX",
+        "Minimal UI"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Dáng lưỡi hái gọn gàng, hiệu ứng linh hồn ma mị đúng chất tử thần nhưng chưa có Custom UI hay Animation riêng nên thua điểm chi tiết so với Black Fairy."
+    },
+    "scores": {
+      "bossHunt": 8.1,
+      "moneyEvent": 7.9,
+      "afkMacro": 7.8,
+      "aesthetics": 8.1,
+      "wishValue": 7.8,
+      "overall": 8.0,
+      "tier": "S"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.0/10",
+      "pros": [
+        "Lure 999.999%, dây 999m, Durability >200 câu được mọi loại hồ đặc biệt (Lava/Brine/Noxious).",
+        "Control 0.177 kết hợp chém stun đều đặn giúp kéo khá mượt tay và ổn cho macro nhẹ.",
+        "Nội tại nhân 1.5× Final Weight cho cá Paranormal giữ thu nhập ở mức khá tốt."
+      ],
+      "cons": [
+        "Đột biến chính Paranormal chỉ nhân 5× — hụt hơi rõ rệt trước dàn cần 9×–12× đời mới.",
+        "Resilience gốc 16.66% thấp, dễ bị cá boss vùng vẫy nếu không gắn Enchant.",
+        "Chưa có Rod Mastery, Custom UI hay Animation riêng."
+      ],
+      "summary": "Một cây lưỡi hái Limited đẹp, tốc độ câu nhanh và câu được mọi vùng chất lỏng, nhưng hiện bị Black Fairy và Hades' Soul-Scythe lấn át ở phân khúc lưỡi hái endgame."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/SOULREAPER",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/soulreaper.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/f/fc/SOULREAPER.png",
+      "youtubeVideoId": "6DJEYTFKzKg",
+      "youtubeTitle": "Obtaining The SOULREAPER DEV ROD In Fisch! (Best Scythe?!?)",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "chrysalis",
+    "name": "Chrysalis",
+    "category": "Endgame Limited",
+    "obtainability": {
+      "status": "Limited",
+      "method": "Hoàn thành chuỗi nhiệm vụ của NPC Hex (yêu cầu Level 1000, ra mắt v1.39.0). Đã đóng Limited (Unobtainable).",
+      "levelRequirement": 1000,
+      "wishEligible": true,
+      "wishNote": "Cần Limited hiếm với Resilience 100% độc nhất vô nhị và vừa được buff lớn ở v2.04.0; phù hợp sưu tầm hoặc build farm Flora 10×."
+    },
+    "stats": {
+      "lureSpeed": "100%",
+      "luck": "250%",
+      "control": 0.1,
+      "resilience": "100%",
+      "maxKg": "inf",
+      "lineDistance": "100m",
+      "durability": 0,
+      "specialFlags": [
+        "100% Base Resilience",
+        "Progress Speed +33%",
+        "25% Extra Flora Fish (PB1 Bypass)",
+        "Custom UI"
+      ]
+    },
+    "passives": [
+      "100% Resilience gốc — cá gần như đứng yên tuyệt đối trên thanh kéo!",
+      "+33% Progress Speed (được buff mạnh từ +10% lên +33% ở v2.04.0, kèm Luck 150%→250%, Control 0→0.1).",
+      "100% cá bắt ra đều có đột biến: 80% Bloom (6×) và 20% Flora (10×).",
+      "25% cơ hội đầu minigame xuất hiện Con Mắt (Eye) tự bắt thêm 1 con cá phụ (xuyên Passive-Block 1) chắc chắn mang đột biến Flora (10×) kèm +35% Shiny (1.85×) và +35% Sparkling (1.85×)!"
+    ],
+    "mastery": {
+      "hasMastery": false,
+      "summary": "Chưa có Rod Mastery riêng.",
+      "skins": []
+    },
+    "mutations": [
+      {
+        "name": "Flora",
+        "multiplier": 10.0,
+        "chance": "20% (+100% on 25% Eye fish)"
+      },
+      {
+        "name": "Bloom",
+        "multiplier": 6.0,
+        "chance": "80%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Immortal + Overclocked",
+        "Herculean + Piercing"
+      ],
+      "moneyEvent": [
+        "Immortal + Sea Prince",
+        "Sea Overlord + Sea Prince"
+      ],
+      "afkMacro": [
+        "Herculean + Sea Prince",
+        "Controlled + Steady"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Botanical Cocoon / Ethereal Metamorphosis",
+      "visualStyleTags": [
+        "Organic Silhouette",
+        "Custom UI",
+        "Minimal VFX"
+      ],
+      "slopRisk": "None",
+      "aestheticNotes": "Thiết kế hữu cơ tinh tế lấy cảm hứng từ kén bướm và hoa cỏ, không nhồi VFX lòe loẹt, có Custom UI thanh nhã rất dễ nhìn."
+    },
+    "scores": {
+      "bossHunt": 7.3,
+      "moneyEvent": 8.4,
+      "afkMacro": 8.7,
+      "aesthetics": 8.4,
+      "wishValue": 8.1,
+      "overall": 8.1,
+      "tier": "S"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.3/10",
+      "pros": [
+        "100% Resilience gốc khiến ngay cả những con cá siêu giật cũng trở nên hiền hòa, cực sướng để treo AFK sau khi gắn Herculean.",
+        "Đợt buff v2.04.0 hồi sinh Chrysalis cực mạnh (Luck 250%, +33% PS, Control 0.1).",
+        "100% cá có đột biến (6×/10×) cộng thêm 25% cá phụ Flora 10× tỉ lệ Shiny/Sparkling cực cao."
+      ],
+      "cons": [
+        "Control gốc 0.1 khá hẹp nếu không gắn Enchant tăng Control.",
+        "Không có Forced Progress Speed hay Durability câu Lava/Brine."
+      ],
+      "summary": "Viên ngọc ẩn sau bản buff v2.04.0. Nếu thích cảm giác cá đứng im không giật và farm cá Shiny/Sparkling Flora 10× thì Chrysalis cực kỳ thú vị."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Chrysalis",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/chrysalis.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/0/01/Chrysalis.png",
+      "youtubeVideoId": "L9s2ZMeOfAY",
+      "youtubeTitle": "Getting Chrysalis Part 1 | Fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "fallen-snowblade",
+    "name": "Fallen Snowblade",
+    "category": "Endgame Limited",
+    "obtainability": {
+      "status": "Limited",
+      "method": "Hoàn thành chuỗi nhiệm vụ của NPC Sno & Leprechaun Sno tại Snowcap Island (yêu cầu Level 1000, ra mắt v1.38.0). Đã đóng Limited (Unobtainable).",
+      "levelRequirement": 1000,
+      "wishEligible": true,
+      "wishNote": "Cực hợp bối cảnh mùa đông Fischmas 3 nhờ Control 0.39 (rộng thứ nhì game) và buff mùa Winter (+75% Progress Speed, 50% Snowy 10×)."
+    },
+    "stats": {
+      "lureSpeed": "75%",
+      "luck": "219%",
+      "control": 0.39,
+      "resilience": "15%",
+      "maxKg": "21,512,406kg",
+      "lineDistance": "50m",
+      "durability": 0,
+      "specialFlags": [
+        "0.39 Control (69% Bar)",
+        "Winter +75% PS",
+        "15% +75% Start Progress"
+      ]
+    },
+    "passives": [
+      "15% cơ hội nhận ngay +75% Progress ở đầu minigame.",
+      "Mùa Đông (Winter): +75% Progress Speed, 50% Snowy (10×), 50% Frozen (1.5×) (đã buff Snowy từ 45% lên 50% ở v2.04.0).",
+      "Mùa Xuân & Thu: +50% Progress Speed, 20% Snowy (10×), 10% Glacial (8×), 70% Frozen (1.5×).",
+      "Mùa Hè (Summer): +25% Progress Speed, 5% Glacial (8×)."
+    ],
+    "mastery": {
+      "hasMastery": false,
+      "summary": "Chưa có Rod Mastery riêng.",
+      "skins": []
+    },
+    "mutations": [
+      {
+        "name": "Snowy (Winter)",
+        "multiplier": 10.0,
+        "chance": "50% (Winter) / 20% (Spr-Aut)"
+      },
+      {
+        "name": "Glacial",
+        "multiplier": 8.0,
+        "chance": "10% (Spr-Aut) / 5% (Summer)"
+      },
+      {
+        "name": "Frozen",
+        "multiplier": 1.5,
+        "chance": "50% (Winter) / 70% (Spr-Aut)"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Hasty + Overclocked",
+        "Rapid Catcher Bait + Piercing"
+      ],
+      "moneyEvent": [
+        "Sea Overlord + Sea Prince (cần mồi bổ sung Lure Speed)"
+      ],
+      "afkMacro": [
+        "Hasty + Resilient",
+        "Swift + Mystical"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Frostbitten Greatsword / Alpine Winter Relic",
+      "visualStyleTags": [
+        "Frost Blade Silhouette",
+        "Clean Ice VFX",
+        "Seasonal Identity"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Thanh đại kiếm băng gọn gàng, sắc lạnh với hiệu ứng tuyết rơi vừa đủ, rất hợp không khí Fischmas 3 dù thiếu Custom UI."
+    },
+    "scores": {
+      "bossHunt": 7.5,
+      "moneyEvent": 7.7,
+      "afkMacro": 9.1,
+      "aesthetics": 8.2,
+      "wishValue": 7.9,
+      "overall": 8.0,
+      "tier": "S"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.1/10",
+      "pros": [
+        "Control 0.39 (thanh kéo chiếm 69% màn hình) — chỉ đứng sau Polaris 0.40 ở nhóm cần Endgame Limited.",
+        "Trong mùa Đông đạt +75% Progress Speed, 50% Snowy (10×) và 15% khởi đầu +75% Progress cực kỳ bùng nổ.",
+        "Treo AFK cực sướng một khi đã bù Lure Speed lên 100%."
+      ],
+      "cons": [
+        "Lure Speed gốc chỉ 75% và dây ngắn 50m, bắt buộc phải bù Lure bằng mồi hoặc Enchant Hasty.",
+        "Sức mạnh phụ thuộc nặng vào mùa (mùa Hè tụt hiệu năng rõ rệt).",
+        "Resilience 15% thấp và Max Kg không vô hạn (21.5M kg tuy đủ hầu hết cá nhưng vẫn có giới hạn)."
+      ],
+      "summary": "Lựa chọn cực kỳ thú vị cho người mê kiếm băng và Control siêu rộng, đặc biệt tỏa sáng trong mùa Đông. Tuy nhiên Polaris Serenade và Astraeus Serenade vẫn ổn định quanh năm hơn."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Fallen_Snowblade",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/fallen-snowblade.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/1/1d/Fallen_Snowblade.png",
+      "youtubeVideoId": "TlW8IZV1PkQ",
+      "youtubeTitle": "Fallen Snowblade #roblox #fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "migurod",
+    "name": "MiguRod",
+    "category": "Endgame Limited",
+    "obtainability": {
+      "status": "Limited",
+      "method": "Sự kiện Cá Tháng Tư 2026 (v1.77.0.3): giải đố + hoàn thành quest Migura và mua với 4,014,014 C$ (yêu cầu Level 401). Đã đóng Limited (Unobtainable).",
+      "levelRequirement": 401,
+      "wishEligible": true,
+      "wishNote": "Cần sự kiện April Fool's độc bản có nhân đôi 2 cá xuyên Passive-Block 2 và rơi Exalted/Enchant Relic, nhưng Resilience -185% rất kén người chơi."
+    },
+    "stats": {
+      "lureSpeed": "427%",
+      "luck": "237%",
+      "control": 0.101,
+      "resilience": "-185%",
+      "maxKg": "inf",
+      "lineDistance": "401m",
+      "durability": ">200",
+      "specialFlags": [
+        "Lava",
+        "Noxious",
+        "Brine",
+        "Disturbance +4",
+        "+31% Start Progress",
+        "Mesmerizer (PB2 Bypass)",
+        "Custom UI"
+      ]
+    },
+    "passives": [
+      "Khởi đầu minigame luôn được tặng ngay +31% Progress; Lure 427%, Durability >200 (câu mọi vùng dịch).",
+      "40.1% cơ hội áp đột biến Supersonic (8.01×).",
+      "Mesmerizer (mỗi 3 lượt câu): Tặng thêm 2 con cá khác nhau (xuyên Passive-Block 2!) với 100% Mesmerized (3.2×), +14% Shiny (1.85×), 9% rơi Enchant Relic và 1% rơi Exalted Relic!",
+      "41% cơ hội mỗi lần cá di chuyển kích hoạt hiệu ứng hỗ trợ nhịp kéo (chủ đề Vocaloid/Miku)."
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở ở Lv 1000: phần thưởng tối thượng là skin Mankind's Demise (cũng có skin Time Reaper).",
+      "skins": [
+        "Mankind's Demise",
+        "Time Reaper"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Supersonic",
+        "multiplier": 8.01,
+        "chance": "40.1%"
+      },
+      {
+        "name": "Mesmerized (Bonus x2 Fish)",
+        "multiplier": 3.2,
+        "chance": "Every 3 catches (100%)"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Starforged Spirit + Sanctified",
+        "Mystical + Resilient"
+      ],
+      "moneyEvent": [
+        "Mystical + Sea Prince",
+        "Herculean + Sea Prince"
+      ],
+      "afkMacro": [
+        "Không phù hợp AFK (Resilience -185% cá giật điên loạn)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Vocaloid Cyber-Pop Parody (April Fool's 2026)",
+      "visualStyleTags": [
+        "Meme/Pop Tribute",
+        "Custom UI",
+        "Custom Animation",
+        "High-Energy VFX"
+      ],
+      "slopRisk": "Medium",
+      "aestheticNotes": "Ngoại hình vui nhộn đậm chất April Fool's (cảm hứng Hatsune Miku / Mesmerizer), có Custom UI & nhạc/hiệu ứng riêng nhưng màu sắc và VFX hơi ồn ào theo chủ đích meme."
+    },
+    "scores": {
+      "bossHunt": 7.4,
+      "moneyEvent": 8.6,
+      "afkMacro": 2.8,
+      "aesthetics": 6.8,
+      "wishValue": 7.9,
+      "overall": 6.6,
+      "tier": "A"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.2/10",
+      "pros": [
+        "Mesmerizer mỗi 3 lượt tặng thêm 2 cá xuyên PB2 + tỉ lệ rơi trực tiếp Enchant Relic (9%) và Exalted Relic (1%) cực ngon để farm Relic.",
+        "+31% khởi đầu mỗi lượt + Lure 427% + Durability >200 + Mastery skin Mankind's Demise cực ngầu.",
+        "Chỉ yêu cầu Level 401."
+      ],
+      "cons": [
+        "Resilience -185% khiến cá giật cực gắt, buộc phải kéo tay tập trung cao độ hoặc đắp mồi/Enchant Resilience.",
+        "Không thể treo AFK ổn định."
+      ],
+      "summary": "Cây cần meme nhưng sức mạnh farm Relic & sản lượng cá hoàn toàn nghiêm túc. Rất vui để sưu tầm nếu bạn thích phong cách Vocaloid và không ngại Resilience âm sâu."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/MiguRod",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/migurod.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/9/92/MiguRod.png",
+      "youtubeVideoId": "ZbmjAeOkyRE",
+      "youtubeTitle": "MiguRod vs Bloop Fish! 🎣 #roblox #fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "lullaby",
+    "name": "Lullaby",
+    "category": "Endgame Limited",
+    "obtainability": {
+      "status": "Limited",
+      "method": "Hoàn thành chuỗi nhiệm vụ của NPC Simon tại vùng Hawaii (yêu cầu Level 500, ra mắt v1.82.0). Đã đóng Limited (Unobtainable).",
+      "levelRequirement": 500,
+      "wishEligible": true,
+      "wishNote": "Cực kỳ được cộng đồng r/FischRoblox đề xuất cho người chơi dưới Lv 1000 (chỉ cần Lv 500), thẩm mỹ top đầu và treo AFK siêu mượt."
+    },
+    "stats": {
+      "lureSpeed": "90%",
+      "luck": "225%",
+      "control": 0.25,
+      "resilience": "25%",
+      "maxKg": "inf",
+      "lineDistance": "225m",
+      "durability": 200,
+      "specialFlags": [
+        "Lava",
+        "Noxious",
+        "Brine",
+        "Disturbance +2",
+        "Moonlight Center-Fling + Stun",
+        "Custom UI",
+        "Instrument Rod"
+      ]
+    },
+    "passives": [
+      "Đột biến ánh sáng êm dịu: 24% Prismatic (6.5× — tăng lên 30% vào Ban Đêm), 18% Rainbow (6×), 12% Mythical (5.5×), +2% Shiny/Sparkling.",
+      "Moonlight Ray (mỗi 2–4 nhịp): Bắn tia trăng kéo con cá văng thẳng về chính giữa thanh kéo, Stun cá 0.5 giây và cộng +5% Progress!",
+      "Durability 200 cho phép câu mọi vùng chất lỏng (Lava, Brine, Noxious)."
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở ở Lv 1000: phần thưởng tối thượng là skin Serenity cùng danh hiệu nhạc hòa âm.",
+      "skins": [
+        "Serenity",
+        "Nameless Illuminator"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Prismatic",
+        "multiplier": 6.5,
+        "chance": "24% (30% Night)"
+      },
+      {
+        "name": "Rainbow",
+        "multiplier": 6.0,
+        "chance": "18%"
+      },
+      {
+        "name": "Mythical",
+        "multiplier": 5.5,
+        "chance": "12%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Magnitude Might + Sanctified",
+        "Overclocked + Resilient"
+      ],
+      "moneyEvent": [
+        "Sea Overlord + Sea Prince",
+        "Blessed Song + Greed"
+      ],
+      "afkMacro": [
+        "Swift + Sea Prince",
+        "Mystical + Steady"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Moonlit Lullaby / Dreamy Nocturne Instrument",
+      "visualStyleTags": [
+        "Clean Silhouette",
+        "Custom UI",
+        "Custom Music",
+        "Custom Animation",
+        "Soft Moonbeam VFX"
+      ],
+      "slopRisk": "None",
+      "aestheticNotes": "Tuyệt tác thẩm mỹ đúng nghĩa Anti-Slop: tông ánh trăng mềm mại, âm thanh du dương, hoạt ảnh thanh lịch (vừa được thêm ở v2.10.0) và skin Nameless Illuminator cực kỳ có gu."
+    },
+    "scores": {
+      "bossHunt": 7.4,
+      "moneyEvent": 7.6,
+      "afkMacro": 9.3,
+      "aesthetics": 9.6,
+      "wishValue": 8.9,
+      "overall": 8.2,
+      "tier": "S"
+    },
+    "communityVerdict": {
+      "approvalRating": "9.1/10",
+      "pros": [
+        "Thẩm mỹ & âm thanh top 1–2 toàn game, cực kỳ thư giãn, không hề chói mắt.",
+        "Moonlight Ray kéo cá về giữa + stun 0.5s kết hợp Control 0.25 và Durability 200 khiến treo AFK/chơi chill siêu sướng.",
+        "Chỉ yêu cầu Level 500 — thân thiện với người chơi mid-endgame dùng Santa's Wish."
+      ],
+      "cons": [
+        "Hệ số đột biến tối đa chỉ 6.5× (Prismatic) nên farm C$ chậm hơn rõ rệt so với Astraeus/Halibut/Black Fairy.",
+        "Lure gốc 90% (cần thêm mồi nhẹ để đạt 100% cắn ngay) và không có Forced Progress Speed."
+      ],
+      "summary": "Ứng viên số 1 nếu slot Wish 'cần Đẹp' của bạn đặt yếu tố thư giãn, âm nhạc và thẩm mỹ thuần khiết lên trên hết. Rất hợp ghép cặp cùng 1 cây Boss/C$ hạng nặng như Halibut Harpoon."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Lullaby",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/lullaby.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/9/9a/Lullaby.png",
+      "youtubeVideoId": "AotVS6f4YP4",
+      "youtubeTitle": "Showcasing The LULLABY ROD In Fisch! #roblox #fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "noiseform",
+    "name": "Noiseform",
+    "category": "Endgame Limited",
+    "obtainability": {
+      "status": "Limited",
+      "method": "Chuỗi quest Mysterious Shadow (thắp nến tại Shady Bazaar trong Cursed Storm, ra mắt v1.87.3). Ghi nhận Limited trong Rod Journal (không khóa cấp mở khóa).",
+      "levelRequirement": 0,
+      "wishEligible": true,
+      "wishNote": "Cần Limited thiết kế độc bản có +7% Forced Progress Speed và 35% rơi cá phụ Soultorn 8.5× (1.85× cân nặng). Đáng Wish nếu thích chất âm thanh/brutalist."
+    },
+    "stats": {
+      "lureSpeed": "125%",
+      "luck": "290%",
+      "control": 0.0,
+      "resilience": "65%",
+      "maxKg": "inf",
+      "lineDistance": "100m",
+      "durability": 0,
+      "specialFlags": [
+        "Disturbance +4",
+        "Progress Speed +15%",
+        "Forced Progress +7%",
+        "Sound Zones Mechanic",
+        "Weight +22%",
+        "Custom UI"
+      ]
+    },
+    "passives": [
+      "+22% Weight Boost, +15% Progress Speed và +7% Forced Progress Speed.",
+      "Đột biến: 35% Soultorn (8.5×) và 25% Flowed (6.5×).",
+      "Mỗi lần câu có 35% cơ hội tặng thêm 1 con cá Soultorn độ hiếm từ Legendary trở lên kèm hệ số 1.85× Weight Boost!",
+      "Sound Zones (50% mỗi 3.5 giây): tạo 3 vùng âm thanh (mỗi vùng chiếm 12% thanh kéo) mang lại hiệu ứng đẩy tiến độ/buff khi căn cá vào vùng."
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở ở Lv 1000: mở khóa skin Ravereign cùng loạt skin cao cấp như Petrichor và Retraxx.",
+      "skins": [
+        "Ravereign",
+        "Petrichor",
+        "Retraxx"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Soultorn",
+        "multiplier": 8.5,
+        "chance": "35% (+35% bonus Leg+ fish w/ 1.85x Wt)"
+      },
+      {
+        "name": "Flowed",
+        "multiplier": 6.5,
+        "chance": "25%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Starforged Spirit + Sanctified",
+        "Herculean + Overclocked"
+      ],
+      "moneyEvent": [
+        "Herculean + Sea Prince",
+        "Sea Overlord + Sea Prince"
+      ],
+      "afkMacro": [
+        "Herculean + Steady (Control 0 cần bù Control mạnh)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Audio Waveform / Brutalist Sound Synthesizer",
+      "visualStyleTags": [
+        "Geometric Audio Silhouette",
+        "Custom UI",
+        "Custom Animation",
+        "Waveform Zones"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Thiết kế hình học sóng âm đầy tính kỹ thuật (phong cách máy tổng hợp âm thanh), VFX vùng sóng rõ ràng, có chiều sâu nghệ thuật khác hẳn các cây cần phép thuật đại trà."
+    },
+    "scores": {
+      "bossHunt": 8.2,
+      "moneyEvent": 8.8,
+      "afkMacro": 5.8,
+      "aesthetics": 8.9,
+      "wishValue": 8.5,
+      "overall": 7.9,
+      "tier": "S"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.5/10",
+      "pros": [
+        "35% tặng thêm cá Soultorn (8.5×) từ Legendary trở lên kèm 1.85× Weight Boost cho dòng tiền và Bestiary cực tốt.",
+        "Resilience 65% rất cao, bù đắp phần lớn cho Control 0.0.",
+        "Có +7% Forced Progress Speed, Rod Mastery và bộ skin cực chất (Petrichor, Ravereign)."
+      ],
+      "cons": [
+        "Control gốc 0.0 (chỉ 30% thanh) khá kén người treo AFK nếu không gắn Herculean.",
+        "Không có Durability để câu Lava/Brine."
+      ],
+      "summary": "Cây cần giàu cá tính cả về lối chơi lẫn thẩm mỹ âm thanh. Rất đáng giá nếu bạn đã có 1 cây AFK và muốn thêm 1 cây vừa đẹp lạ vừa farm cá hiếm/C$ khỏe."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Noiseform",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/noiseform.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/5/54/Noiseform.png",
+      "youtubeVideoId": "CGfWlbNaTzU",
+      "youtubeTitle": "ALL NOISEFORM PASSIVES! #fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "sword-of-darkness",
+    "name": "Sword of Darkness",
+    "category": "Endgame Limited",
+    "obtainability": {
+      "status": "Limited",
+      "method": "Mua từ thương nhân xoay tua Silver Scalper với giá 50,000,000 C$ (ra mắt v1.52.0, mở bán lại trong đợt xoay tua từ v2.08.0).",
+      "levelRequirement": 0,
+      "wishEligible": true,
+      "wishNote": "Không khuyến nghị ưu tiên Wish cao nhất vì Silver Scalper có thể quay lại bán bằng C$ (50M) và chỉ số Control -0.17 / Resilience -50% cực khó thuần."
+    },
+    "stats": {
+      "lureSpeed": "250%",
+      "luck": "250%",
+      "control": -0.17,
+      "resilience": "-50%",
+      "maxKg": "1,000,000kg",
+      "lineDistance": "100m",
+      "durability": 0,
+      "specialFlags": [
+        "Slash Stun (25%)",
+        "Darkness I-III Stack (+150% PS)",
+        "Custom UI"
+      ]
+    },
+    "passives": [
+      "Slash Passive: 25% cơ hội mỗi lần cá di chuyển chém +3% Progress và Stun cá 0.35 giây.",
+      "Cơ chế cộng dồn Darkness (duy trì 30s mỗi tầng, rework theo Status Effect ở v1.87.2): Darkness I (+10% PS, 5% Darkness 9.4×) → Darkness II (+20% PS, 10% Darkness 9.4×) → Darkness III (+150% Progress Speed và tỉ lệ Darkness 9.4× cao nhất!)."
+    ],
+    "mastery": {
+      "hasMastery": false,
+      "summary": "Chưa có Rod Mastery riêng.",
+      "skins": []
+    },
+    "mutations": [
+      {
+        "name": "Darkness",
+        "multiplier": 9.4,
+        "chance": "5%–15%+ (scales w/ Darkness I-III)"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Herculean + Overclocked (bắt buộc bù Control)",
+        "Controlled + Resilient"
+      ],
+      "moneyEvent": [
+        "Herculean + Sea Prince",
+        "Mystical + Sea Prince"
+      ],
+      "afkMacro": [
+        "Không phù hợp AFK (Control -0.17 & Resilience -50%)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Obsidian Greatsword / Classic Dark Knight Blade",
+      "visualStyleTags": [
+        "Dark Blade Silhouette",
+        "Custom UI",
+        "Minimal Dark VFX"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Thanh hắc kiếm tối giản mang vẻ sắc bén cổ điển, đối xứng trực tiếp với Sword of Light. Ít hiệu ứng thừa, thiên về phom dáng vũ khí thuần."
+    },
+    "scores": {
+      "bossHunt": 7.7,
+      "moneyEvent": 7.3,
+      "afkMacro": 2.0,
+      "aesthetics": 8.0,
+      "wishValue": 5.8,
+      "overall": 6.3,
+      "tier": "B"
+    },
+    "communityVerdict": {
+      "approvalRating": "7.4/10",
+      "pros": [
+        "Khi duy trì được tầng Darkness III (+150% Progress Speed) cộng với Lure 250% và chém stun 0.35s, tốc độ kéo cực nhanh.",
+        "Đột biến Darkness 9.4× có giá trị cao, không yêu cầu Level.",
+        "Ngoại hình kiếm đen gọn gàng, đẹp đôi với Sword of Light."
+      ],
+      "cons": [
+        "Control -0.17 và Resilience -50% là cực hình nếu không lắp Enchant Herculean + mồi tăng Resilience.",
+        "Max Kg giới hạn 1,000,000kg và dễ mất chuỗi Darkness III nếu ngắt nhịp 30s.",
+        "Có thể mua lại bằng C$ khi Silver Scalper về hàng nên dùng Wish khá phí."
+      ],
+      "summary": "Cây kiếm thách thức kỹ năng giống bản thu nhỏ của Tryhard/Onirifalx. Nên để dành tiền mua ở Silver Scalper thay vì tốn vé Santa's Wish."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Sword_of_Darkness",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/sword-of-darkness.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/5/51/Sword_of_Darkness.png",
+      "youtubeVideoId": "GJRi5TMVIJ8",
+      "youtubeTitle": "Sword of Darkness Rod  #roblox #fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "sword-of-light",
+    "name": "Sword of Light",
+    "category": "Endgame Limited",
+    "obtainability": {
+      "status": "Limited",
+      "method": "Mua từ thương nhân xoay tua Silver Scalper với giá 17,500,000 C$ (yêu cầu Level 100, ra mắt v1.97.0, quay lại ở v2.08.0).",
+      "levelRequirement": 100,
+      "wishEligible": true,
+      "wishNote": "Cần xoay tua Silver Scalper giá 17.5M C$ — rất mạnh và dễ chơi nhưng không nên đốt vé Santa's Wish nếu bạn có thể đợi Silver Scalper để dành vé cho cần quest đóng vĩnh viễn."
+    },
+    "stats": {
+      "lureSpeed": "200%",
+      "luck": "250%",
+      "control": 0.17,
+      "resilience": "50%",
+      "maxKg": "1,000,000kg",
+      "lineDistance": "100m",
+      "durability": 0,
+      "specialFlags": [
+        "70% Slash Stun",
+        "Light I-III Forced Progress Speed",
+        "Custom UI"
+      ]
+    },
+    "passives": [
+      "Slash Passive cực dày: 70% cơ hội mỗi lần cá di chuyển chém +3% Progress và Stun cá 0.1 giây!",
+      "Chuỗi cộng dồn Light (duy trì 30s sau mỗi Perfect Catch): Light I (+5% Forced Progress Speed, 5% Light 7.2×) → Light II (+10% Forced PS, 10% Light 7.2×) → Light III (Forced Progress Speed & tỉ lệ Light 7.2× cao hơn nữa)."
+    ],
+    "mastery": {
+      "hasMastery": false,
+      "summary": "Chưa có Rod Mastery riêng.",
+      "skins": []
+    },
+    "mutations": [
+      {
+        "name": "Light",
+        "multiplier": 7.2,
+        "chance": "5%–15%+ (scales w/ Light I-III)"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Starforged Spirit + Sanctified + Twisted",
+        "Overclocked + Piercing"
+      ],
+      "moneyEvent": [
+        "Sea Overlord + Sea Prince",
+        "Blessed Song + Greed"
+      ],
+      "afkMacro": [
+        "Herculean + Sea Prince",
+        "Steady + Mystical"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Radiant Paladin Broadsword / Pure Light Relic",
+      "visualStyleTags": [
+        "Clean Sword Silhouette",
+        "Custom UI",
+        "Zero Visual Clutter"
+      ],
+      "slopRisk": "None",
+      "aestheticNotes": "Thanh thánh kiếm trắng-vàng tối giản, không gắn VFX cầu kỳ thừa thãi, giữ đúng độ sạch của phong cách vũ khí cổ điển."
+    },
+    "scores": {
+      "bossHunt": 8.5,
+      "moneyEvent": 7.6,
+      "afkMacro": 8.4,
+      "aesthetics": 8.3,
+      "wishValue": 6.4,
+      "overall": 8.2,
+      "tier": "S"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.6/10",
+      "pros": [
+        "70% chém +3% & stun mỗi pha cá chạy kết hợp Resilience 50% và Control 0.17 làm thanh kéo siêu đầm và nhanh.",
+        "Cộng dồn Forced Progress Speed (Light I–III) giúp xử lý cá khóa tiến độ rất tốt ở tầm giá 17.5M C$ / Level 100.",
+        "Dễ dùng hơn Sword of Darkness gấp nhiều lần."
+      ],
+      "cons": [
+        "Giới hạn cân nặng 1,000,000kg và không có Durability câu vùng độc/nham thạch.",
+        "Đột biến Light 7.2× tỉ lệ khởi điểm thấp (5%–15%), cần giữ Perfect Catch liên tục."
+      ],
+      "summary": "Bản nâng cấp cực kỳ thực dụng và thân thiện đối lập với Sword of Darkness. Nên mua trực tiếp khi Silver Scalper bán thay vì tiêu vé Santa's Wish."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Sword_of_Light",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/sword-of-light.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/f/f8/Sword_of_Light.png",
+      "youtubeVideoId": "gABLIqWJbKc",
+      "youtubeTitle": "Sword of Light Showcase - Roblox Fisch #fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "wingripper",
+    "name": "Wingripper",
+    "category": "Endgame Limited",
+    "obtainability": {
+      "status": "Limited",
+      "method": "Hoàn thành chuỗi nhiệm vụ của NPC Goth (yêu cầu Level 1000, ra mắt v1.39.0). Đã đóng Limited (Unobtainable).",
+      "levelRequirement": 1000,
+      "wishEligible": true,
+      "wishNote": "Cần Limited có tốc độ kéo Ban Đêm điên rồ (+178% PS & +22% Forced PS). Rất đáng cân nhắc nếu bạn thích săn Boss ban đêm bằng Totem Sundial."
+    },
+    "stats": {
+      "lureSpeed": "222%",
+      "luck": "222%",
+      "control": 0.22,
+      "resilience": "22%",
+      "maxKg": "inf",
+      "lineDistance": "222m",
+      "durability": 0,
+      "specialFlags": [
+        "Night +178% PS",
+        "Night +22% Forced PS",
+        "Dynamic Control Speed",
+        "Custom UI",
+        "Instrument Rod"
+      ]
+    },
+    "passives": [
+      "Ban Ngày (Day): +22% Progress Speed và 40% đột biến Diurnal (7× — buff từ 27% lên 40% ở v2.04.0).",
+      "Ban Đêm (Night): +178% Progress Speed, +22% Forced Progress Speed, 40% đột biến Nocturnal (9× — buff từ 7% lên 40% ở v2.04.0), đồng thời khóa Control gốc về -0.2 nhưng thanh Control di chuyển NHANH hơn khi tiến về phía cá và CHẬM lại khi trượt ra xa cá."
+    ],
+    "mastery": {
+      "hasMastery": false,
+      "summary": "Chưa có Rod Mastery riêng.",
+      "skins": []
+    },
+    "mutations": [
+      {
+        "name": "Nocturnal (Night)",
+        "multiplier": 9.0,
+        "chance": "40%"
+      },
+      {
+        "name": "Diurnal (Day)",
+        "multiplier": 7.0,
+        "chance": "40%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Magnitude Might + Sanctified + Crested",
+        "Herculean + Overclocked"
+      ],
+      "moneyEvent": [
+        "Herculean + Sea Prince",
+        "Sea Overlord + Sea Prince"
+      ],
+      "afkMacro": [
+        "Herculean + Resilient (chỉ ổn vào Ban Ngày)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Gothic Bat-Winged Instrument / Dual Day-Night Blade",
+      "visualStyleTags": [
+        "Gothic Silhouette",
+        "Custom UI",
+        "Day-Night Contrast"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Ngoại hình cánh dơi gothic gọn gàng, sạch sẽ, không lạm dụng hạt sáng. Lưu ý: bản v2.10.0 từng gỡ tạm bộ animation mới thêm ở v2.09.0."
+    },
+    "scores": {
+      "bossHunt": 9.0,
+      "moneyEvent": 8.4,
+      "afkMacro": 5.5,
+      "aesthetics": 8.1,
+      "wishValue": 8.6,
+      "overall": 7.9,
+      "tier": "S"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.5/10",
+      "pros": [
+        "Sau bản buff v2.04.0 (40% Nocturnal 9× & 40% Diurnal 7×), Wingripper lột xác thành máy nghiền Boss ban đêm cực mạnh.",
+        "+178% Progress Speed + 22% Forced Progress Speed ban đêm giúp xé xác cá khóa tốc độ cực nhanh.",
+        "Lure 222% cắn tức thì và cơ chế bám cá thông minh giảm bớt áp lực của Control -0.2 ban đêm."
+      ],
+      "cons": [
+        "Ban Đêm ép Control gốc về -0.2 khiến treo macro cực kỳ khó ổn định.",
+        "Ban Ngày yếu hơn rõ rệt so với Ban Đêm; không có Durability câu Lava/Brine."
+      ],
+      "summary": "Sát thủ đêm tối thực thụ sau đợt buff lớn năm 2026. Rất sáng giá cho người chơi kéo tay thích dùng Sundial Totem để săn cá khó về đêm."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Wingripper",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/wingripper.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/7/70/Wingripper.png",
+      "youtubeVideoId": "K45e0yuiuLA",
+      "youtubeTitle": "FISCH DEV ROD REVIEW: WINGRIPPER #shorts",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "cinderstring",
+    "name": "Cinderstring",
+    "category": "Endgame Limited",
+    "obtainability": {
+      "status": "Limited",
+      "method": "Hoàn thành chuỗi nhiệm vụ của NPC Rick (yêu cầu Level 1000, ra mắt v1.39.0). Đã đóng Limited (Unobtainable).",
+      "levelRequirement": 1000,
+      "wishEligible": true,
+      "wishNote": "Cần nhạc cụ Limited có chuỗi buff Infernal Melody II (+100% PS, 20% Infernal 10×), nhưng xếp sau các cần UMV/Halibut/Serenade về độ ưu tiên Wish."
+    },
+    "stats": {
+      "lureSpeed": "100%",
+      "luck": "175%",
+      "control": 0.05,
+      "resilience": "80%",
+      "maxKg": "inf",
+      "lineDistance": "200m",
+      "durability": 0,
+      "specialFlags": [
+        "80% Base Resilience",
+        "Progress Speed +30%",
+        "Infernal Melody I-II",
+        "Instrument Rod"
+      ]
+    },
+    "passives": [
+      "+30% Progress Speed gốc và Resilience 80% cực đầm (được buff Control 0→0.05, Lure 95%→100% ở v2.03.0).",
+      "Infernal Melody I (sau 2 Perfect Catch, duy trì 60s): +30% PS, 60% Scorched (3×), 15% Emberflame (5×), 5% Infernal (10×), +35% Luck, -20% Resilience, -0.05 Control.",
+      "Infernal Melody II (thêm 2 Perfect Catch khi đang có Melody I, duy trì 60s): +100% Progress Speed, 20% Infernal (10×), 60% Scorched (3×), 20% Emberflame (5×)."
+    ],
+    "mastery": {
+      "hasMastery": false,
+      "summary": "Chưa có Rod Mastery riêng.",
+      "skins": []
+    },
+    "mutations": [
+      {
+        "name": "Infernal",
+        "multiplier": 10.0,
+        "chance": "5% (Melody I) / 20% (Melody II)"
+      },
+      {
+        "name": "Emberflame",
+        "multiplier": 5.0,
+        "chance": "15%–20%"
+      },
+      {
+        "name": "Scorched",
+        "multiplier": 3.0,
+        "chance": "60%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Herculean + Overclocked",
+        "Controlled + Piercing"
+      ],
+      "moneyEvent": [
+        "Herculean + Sea Prince",
+        "Sea Overlord + Sea Prince"
+      ],
+      "afkMacro": [
+        "Herculean + Steady (Resilience 80% bù Control nhỏ)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Smoldering Acoustic Guitar / Ember Strings",
+      "visualStyleTags": [
+        "Vintage Guitar",
+        "Warm Ember Palette",
+        "Clean Silhouette"
+      ],
+      "slopRisk": "None",
+      "aestheticNotes": "Ngoại hình đàn dây rực than hồng gọn gàng, cổ điển và tiết chế, không có UI hay hạt hiệu ứng rối mắt."
+    },
+    "scores": {
+      "bossHunt": 7.4,
+      "moneyEvent": 7.5,
+      "afkMacro": 6.8,
+      "aesthetics": 8.0,
+      "wishValue": 7.2,
+      "overall": 7.4,
+      "tier": "A+"
+    },
+    "communityVerdict": {
+      "approvalRating": "7.8/10",
+      "pros": [
+        "Resilience 80% cực cao giúp giữ Perfect Catch liên tiếp khá dễ để lên Infernal Melody II (+100% PS).",
+        "100% cá có đột biến khi bật Melody II (20% Infernal 10×).",
+        "Được buff nhẹ ở v2.03.0 lên 100% Lure và thêm Animation ở v2.09.0."
+      ],
+      "cons": [
+        "Control gốc chỉ 0.05 (còn bị trừ -0.05 ở tầng Melody I về 0.0), bắt buộc gắn Herculean.",
+        "Luck 175% khá thấp so với mặt bằng Endgame 250%–350% năm 2026.",
+        "60% cá bị dính Scorched (chỉ 3×) kéo trung bình C$/giờ xuống."
+      ],
+      "summary": "Cây đàn lửa hoài cổ khá thú vị và đầm tay nhờ Resilience 80%, nhưng sức mạnh tổng thể chưa đủ cạnh tranh slot Santa's Wish với Astraeus, Polaris hay Halibut."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Cinderstring",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/cinderstring.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/1/1d/Cinderstring.png",
+      "youtubeVideoId": "j9dKIM59M2s",
+      "youtubeTitle": "Cinderstring Rod #fisch #roblox",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "masterline-rod",
+    "name": "Masterline Rod",
+    "category": "Endgame Permanent",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Hoàn thành 100% Bestiary (trừ cá Secret/Apex/Divine Secret/Limited/Special) và 100% Rod Journal (trừ cần Limited & vài cần đặc biệt). Vĩnh viễn.",
+      "levelRequirement": 0,
+      "wishEligible": false,
+      "wishNote": "CẢNH BÁO BLACKLIST: Masterline Rod đã bị cộng đồng & nhà phát triển chặn khỏi Santa's Wish (Unwishable / Blacklisted). Bắt buộc phải tự hoàn thành 100% Bestiary + Rod Journal mới sở hữu được!"
+    },
+    "stats": {
+      "lureSpeed": "1000%",
+      "luck": "350%",
+      "control": 0.2,
+      "resilience": "50%",
+      "maxKg": "inf",
+      "lineDistance": "250m",
+      "durability": 200,
+      "specialFlags": [
+        "Lava",
+        "Noxious",
+        "Brine",
+        "Disturbance +3",
+        "Progress Speed +50%",
+        "Forced Progress +25%",
+        "Heaven's Ray Stun",
+        "WISH BLACKLISTED"
+      ]
+    },
+    "passives": [
+      "Lure Speed 1000%, Luck 350%, Control 0.2, Resilience 50%, Durability 200 (câu mọi vùng chất lỏng), +50% Progress Speed và +25% Forced Progress Speed!",
+      "Đột biến cực khủng: 30% Ascended (12×), 25% Blessed (8.5×), +8% Shiny (1.85×), +8% Sparkling (1.85×).",
+      "Heaven's Ray: Mỗi 1–3 giây giáng tia sáng trời vào cá, cộng ngay +7.5% Progress và Stun cá 1 giây!",
+      "Ascendant Mastery (1/3 toàn bộ quest Mastery): kích hoạt ngẫu nhiên 1 nội tại phụ từ hệ thống Mastery + thưởng 100,000 XP Rod Journal khi mở khóa."
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery đỉnh cao (mở Lv 1000): kích hoạt nội tại ngẫu nhiên từ Ascendant Mastery, mở khóa skin Masterscepter (và các skin cao cấp Meispear, Tiger's Maw ở v2.14.0).",
+      "skins": [
+        "Masterscepter",
+        "Meispear",
+        "Tiger's Maw"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Ascended",
+        "multiplier": 12.0,
+        "chance": "30%"
+      },
+      {
+        "name": "Blessed",
+        "multiplier": 8.5,
+        "chance": "25%"
+      },
+      {
+        "name": "Shiny / Sparkling Bonus",
+        "multiplier": 1.85,
+        "chance": "+8% each"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Starforged Spirit + Sanctified + Twisted",
+        "Overclocked + Piercing"
+      ],
+      "moneyEvent": [
+        "Sea Overlord + Sea Prince",
+        "Starforged Spirit + Greed"
+      ],
+      "afkMacro": [
+        "Sea Overlord + Mystical",
+        "Steady + Sea Prince"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Ascendant Celestial Sovereign / Pure White Prestige Relic",
+      "visualStyleTags": [
+        "Pure White-Gold",
+        "Custom UI",
+        "Custom Animation",
+        "Heaven's Ray VFX"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Tông trắng thuần khiết (#ffffff) biểu trưng cho danh vọng tối thượng của người hoàn thành 100% game, kèm bộ skin đỉnh cao như Meispear và Tiger's Maw (v2.14.0)."
+    },
+    "scores": {
+      "bossHunt": 9.6,
+      "moneyEvent": 9.5,
+      "afkMacro": 9.2,
+      "aesthetics": 8.4,
+      "wishValue": 0.0,
+      "overall": 9.3,
+      "tier": "S+"
+    },
+    "communityVerdict": {
+      "approvalRating": "9.6/10",
+      "pros": [
+        "Vua toàn diện số 1 của hệ cần Vĩnh Viễn: đứng top đầu ở cả Boss (+25% Forced PS + Heaven's Ray stun 1s), Farm C$ (30% Ascended 12×) lẫn AFK (Control 0.2 + Res 50%).",
+        "Durability 200 đi mọi địa hình, Lure 1000%, Luck 350%, hoạt động mượt trên cả PC lẫn Mobile không cần QTE.",
+        "Danh giá tuyệt đối vì không thể dùng Santa's Wish đi đường tắt."
+      ],
+      "cons": [
+        "BỊ CHẶN (BLACKLISTED) khỏi Santa's Wish — không thể ước lấy được.",
+        "Điều kiện mở khóa (100% Bestiary + 100% Rod Journal) đòi hỏi hàng trăm giờ cày thực sự.",
+        "Trần cân nặng cộng dồn bị giới hạn (~2.25×) nên ở kèo farm tiền tuyệt đối vẫn hơi lép vế 1 chút trước Halibut Harpoon full mồi."
+      ],
+      "summary": "Đích đến tối thượng của mọi người chơi Fisch. Đừng bị lừa chọn nó trên danh sách Santa's Wish vì nó đã bị Blacklist — hãy dùng vé Wish cho Limited như Halibut/Astraeus để giúp bạn cày 100% Bestiary nhanh hơn!"
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Masterline_Rod",
+      "https://fischipedia.org/wiki/Version_2.14.0"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/masterline-rod.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/9/91/Masterline_Rod.png",
+      "youtubeVideoId": "8X4jRt8ceS8",
+      "youtubeTitle": "I UNLOCKED MASTERLINE.. (Fisch)",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "olympian-godbreaker",
+    "name": "Olympian Godbreaker",
+    "category": "Endgame Permanent",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Mua tại Olympian Fissure với 50,000,000 C$ (yêu cầu Level 981 và 100% Bestiary cả 6 vùng Wrath of Olympus: Bellona, Apollo, Poseidon, Zeus, Hades & Olympian Fissure). Vĩnh viễn.",
+      "levelRequirement": 981,
+      "wishEligible": true,
+      "wishNote": "Cần vĩnh viễn nhưng yêu cầu 100% Bestiary toàn bộ Wrath of Olympus + 50M C$ khá nặng. Vẫn nên ưu tiên vé Wish cho cần Limited đóng vĩnh viễn trước."
+    },
+    "stats": {
+      "lureSpeed": "98.1%",
+      "luck": "265%",
+      "control": 0.18,
+      "resilience": "19.81%",
+      "maxKg": "inf",
+      "lineDistance": "98.1m",
+      "durability": ">200",
+      "specialFlags": [
+        "Lava",
+        "Noxious",
+        "Brine",
+        "Disturbance +3",
+        "Progress Speed +35%",
+        "Black Hole 2-5 Extra Fish"
+      ]
+    },
+    "passives": [
+      "+35% Progress Speed, Durability >200 (câu Lava, Brine, Noxious), Disturbance +3.",
+      "Đột biến trọng lực mạnh: 30% Gravitas (9.81×) và 30% Cragged (7×).",
+      "Gravity Pull: 50% mỗi 1.25 giây hút cá về phía thanh Control, cộng +3% Progress nếu cá đang nằm trong thanh.",
+      "Starcaller Cry (30% kích hoạt): gọi Hố Đen (Black Hole) tặng thêm 2 đến 5 con cá có độ hiếm bằng hoặc thấp hơn! Đổi lại áp hiệu ứng -0.15 Control và +5 Disturbance trong 3 lượt câu kế tiếp."
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở ở Lv 1000: mở khóa skin Olympian Ascension (và skin Mukagen Overdrive vừa thêm ở v2.13.0).",
+      "skins": [
+        "Olympian Ascension",
+        "Mukagen Overdrive"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Gravitas",
+        "multiplier": 9.81,
+        "chance": "30%"
+      },
+      {
+        "name": "Cragged",
+        "multiplier": 7.0,
+        "chance": "30%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Herculean + Overclocked",
+        "Starforged Spirit + Sanctified"
+      ],
+      "moneyEvent": [
+        "Sea Overlord + Sea Prince",
+        "Herculean + Sea Prince"
+      ],
+      "afkMacro": [
+        "Herculean + Resilient (bù debuff -0.15 Control từ Starcaller Cry)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Wrath of Olympus / Cosmic Gravity God-Slayer",
+      "visualStyleTags": [
+        "Mythic Gold-Cosmic",
+        "Black Hole VFX",
+        "Custom Animation"
+      ],
+      "slopRisk": "Medium",
+      "aestheticNotes": "Ngoại hình thần thoại Olympus hoành tráng kết hợp hiệu ứng hố đen và skin Mukagen Overdrive rất hút mắt, tuy nhiên hiệu ứng bùng nổ đôi lúc hơi rậm mắt khi farm lâu."
+    },
+    "scores": {
+      "bossHunt": 8.5,
+      "moneyEvent": 9.4,
+      "afkMacro": 6.8,
+      "aesthetics": 7.9,
+      "wishValue": 5.2,
+      "overall": 8.3,
+      "tier": "S"
+    },
+    "communityVerdict": {
+      "approvalRating": "9.0/10",
+      "pros": [
+        "Một trong những máy in tiền C$ vĩnh viễn khỏe nhất game nhờ Starcaller Cry triệu hồi 2–5 cá phụ kết hợp 30% Gravitas (9.81×).",
+        "Durability >200 câu được mọi hồ dung dịch và Gravity Pull hỗ trợ kéo cá về thanh rất tiện.",
+        "Cây cần đại diện đỉnh cao của bản mở rộng Wrath of Olympus."
+      ],
+      "cons": [
+        "Debuff -0.15 Control trong 3 lượt sau Starcaller Cry khiến Control rớt từ 0.18 xuống 0.03 — khá phiền nếu treo AFK.",
+        "Điều kiện cày 100% 6 Bestiary Olympus + 50M C$ cực kỳ tốn thời gian.",
+        "Resilience gốc 19.81% hơi mỏng trước cá giật mạnh."
+      ],
+      "summary": "Vua farm tiền số 2 trong nhóm cần vĩnh viễn (chỉ sau Masterline). Rất đáng cày lâu dài sau khi hoàn thiện đội hình."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Olympian_Godbreaker",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/olympian-godbreaker.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/e/e5/Olympian_Godbreaker.png",
+      "youtubeVideoId": "8M-7dMwEIQY",
+      "youtubeTitle": "Bigenz Gaming Lấy Cần Olympian Godbreaker | HÀNH TRÌNH FISCH NGÀY 10",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "requiem",
+    "name": "Requiem",
+    "category": "Endgame Permanent",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Chế tạo (Crafting) tại Sunken Reliquary tốn 15,000,000 C$ + nguyên liệu (yêu cầu Level 1000, ra mắt v1.67.0). Vĩnh viễn.",
+      "levelRequirement": 1000,
+      "wishEligible": true,
+      "wishNote": "Cần vĩnh viễn chế tạo được bằng C$ và nguyên liệu nên không nên dùng Santa's Wish — hãy tự craft để làm vũ khí đục cá Progress-Locked cực mạnh!"
+    },
+    "stats": {
+      "lureSpeed": "120%",
+      "luck": "277%",
+      "control": 0.1,
+      "resilience": "63%",
+      "maxKg": "1,500,000kg",
+      "lineDistance": "100m",
+      "durability": 0,
+      "specialFlags": [
+        "Disturbance +2",
+        "+5% Progress Per Input Tap",
+        "Progress-Locked Specialist",
+        "Custom UI"
+      ]
+    },
+    "passives": [
+      "Input-Tap Burst: Trong minigame, mỗi lần bắt đầu và kết thúc thao tác nhấn (click/thả chuột) khi cá đang nằm trong thanh Control sẽ cộng thẳng +5% Progress! Có cơ chế điều chỉnh riêng khi kéo cá Progress-Locked dưới ≤ -50% Forced Progress Speed.",
+      "20% cơ hội bắt cá Husk (0.14×); khi bắt được cá Husk sẽ kích hoạt Arcane Finality: giảm cân nặng con Husk còn 0.4× nhưng tặng kèm 1 con cá nhân bản mang đột biến Requies (9.8×) và nhân 1.6× Final Fish Weight!"
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở ở Lv 1000 (thêm ở v2.0): yêu cầu Perfect Catch các cá Tidefall để mở khóa skin Ethereal Requiem.",
+      "skins": [
+        "Ethereal Requiem"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Requies (Arcane Finality Dup)",
+        "multiplier": 9.8,
+        "chance": "20% (1.6x Final Weight)"
+      },
+      {
+        "name": "Husk",
+        "multiplier": 0.14,
+        "chance": "20%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Herculean + Overclocked",
+        "Starforged Spirit + Sanctified"
+      ],
+      "moneyEvent": [
+        "Sea Overlord + Sea Prince",
+        "Herculean + Sea Prince"
+      ],
+      "afkMacro": [
+        "Không phù hợp AFK chuẩn (cơ chế yêu cầu nhấp-thả liên tục)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Sunken Gothic Reliquary / Arcane Liturgical Staff",
+      "visualStyleTags": [
+        "Gothic Relic",
+        "Custom UI",
+        "Custom Animation",
+        "Restrained VFX"
+      ],
+      "slopRisk": "None",
+      "aestheticNotes": "Ngoại hình di vật giáo đường chìm dưới đáy biển đầy chiều sâu, UI và hoạt ảnh rất chỉn chu, đặc biệt là skin Mastery Ethereal Requiem."
+    },
+    "scores": {
+      "bossHunt": 9.3,
+      "moneyEvent": 8.3,
+      "afkMacro": 4.2,
+      "aesthetics": 8.9,
+      "wishValue": 3.8,
+      "overall": 7.8,
+      "tier": "S"
+    },
+    "communityVerdict": {
+      "approvalRating": "9.1/10",
+      "pros": [
+        "Kẻ hủy diệt cá khóa tiến độ (Boss/Hunt) rẻ và dễ tiếp cận nhất nhóm Vĩnh Viễn nhờ cơ chế nhấp-thả +5% Progress kết hợp Resilience 63%.",
+        "Arcane Finality tạo cá Requies 9.8× kèm 1.6× Final Weight cho thu nhập rất tốt.",
+        "Chế tạo được vĩnh viễn chỉ với 15M C$."
+      ],
+      "cons": [
+        "Mỏi tay nếu spam click-release liên tục hàng giờ, không phù hợp treo AFK thông thường.",
+        "Max Kg giới hạn 1,500,000kg và không có Durability câu Lava/Brine.",
+        "Control gốc 0.1 hơi hẹp nếu gặp cá giật nhanh."
+      ],
+      "summary": "Được r/FischRoblox ca ngợi liên tục là một trong những cây cần kéo cá khó ngon nhất game. Nên tự chế tạo thay vì tốn vé Wish."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Requiem",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/requiem.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/9/91/Requiem.png",
+      "youtubeVideoId": "dzyjyNyg87g",
+      "youtubeTitle": "Hướng Dẫn Cách Chế Tạo Cần Requiem 🐟 Passive Siêu Vip Trong Fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "fabulous-rod",
+    "name": "Fabulous Rod",
+    "category": "Endgame Permanent",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Hoàn thành chuỗi nhiệm vụ của Fabulous Deity tại Calm Zone (yêu cầu Level 1000, ra mắt v1.56.0). Vĩnh viễn.",
+      "levelRequirement": 1000,
+      "wishEligible": true,
+      "wishNote": "Cần vĩnh viễn rất mạnh về Forced Progress Speed (+200% tạm thời) nhưng hoàn toàn cày được quanh năm — điểm Wish thấp hơn nhóm Limited."
+    },
+    "stats": {
+      "lureSpeed": "100%",
+      "luck": "300%",
+      "control": 0.0,
+      "resilience": "50%",
+      "maxKg": "inf",
+      "lineDistance": "100m",
+      "durability": 0,
+      "specialFlags": [
+        "Disturbance +3",
+        "+200% Forced PS Burst",
+        "+25% Fish Weight",
+        "Custom UI"
+      ]
+    },
+    "passives": [
+      "+25% Fish Weight gốc và 49% cơ hội áp đột biến Fabulous (9.6×)!",
+      "Slash Passive: 25% mỗi 0.4 giây chém +3% Progress.",
+      "Fabulous Burst: Cứ mỗi 3 nhát chém lập tức nhận +0.2 Control và +200% Forced Progress Speed (hiệu ứng giảm dần trong 3 giây) — thổi bay thanh tiến độ cá Boss khóa tốc độ!"
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở ở Lv 1000: phần thưởng là Golden Fabulous Rod Skin (kèm các skin mới như Royal Butterfly và Nom Bomb ở v2.14.0).",
+      "skins": [
+        "Golden Fabulous Rod",
+        "Royal Butterfly",
+        "Nom Bomb"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Fabulous",
+        "multiplier": 9.6,
+        "chance": "49%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Herculean + Overclocked",
+        "Starforged Spirit + Sanctified"
+      ],
+      "moneyEvent": [
+        "Herculean + Sea Prince",
+        "Sea Overlord + Sea Prince"
+      ],
+      "afkMacro": [
+        "Herculean + Steady"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Flamboyant Glittering Pop / Intentional Camp Glamour",
+      "visualStyleTags": [
+        "Glitter VFX",
+        "Custom UI",
+        "Custom Animation",
+        "Camp Style"
+      ],
+      "slopRisk": "High",
+      "aestheticNotes": "Cố tình thiết kế theo hướng rực rỡ lấp lánh hào nhoáng cực đại — vui mắt theo kiểu meme nhưng thuộc nhóm High Slop Risk với người thích thẩm mỹ tối giản có gu."
+    },
+    "scores": {
+      "bossHunt": 9.1,
+      "moneyEvent": 9.0,
+      "afkMacro": 6.5,
+      "aesthetics": 5.2,
+      "wishValue": 4.2,
+      "overall": 7.9,
+      "tier": "S"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.9/10",
+      "pros": [
+        "Mỗi 3 nhát chém bùng nổ +200% Forced Progress Speed và +0.2 Control — kéo cá Boss cực nhanh dù không cần QTE phức tạp.",
+        "49% đột biến Fabulous (9.6×) + +25% cân nặng + Luck 300% cho thu nhập C$ cực kỳ ổn định.",
+        "Vĩnh viễn có thể cày được và có Rod Mastery."
+      ],
+      "cons": [
+        "Control gốc 0.0 trước khi nổ chuỗi 3 nhát chém, cần Enchant Herculean để khỏi hụt đầu lượt.",
+        "Ngoại hình & VFX chói lóa kiểu meme không hợp gu thẩm mỹ tinh tế.",
+        "Không có Durability câu Lava/Brine."
+      ],
+      "summary": "Sức mạnh thực chiến chuẩn hạng S+ ẩn sau vẻ ngoài meme lấp lánh. Một trong những cần vĩnh viễn tốt nhất cho cả Boss lẫn C$ nếu bạn không quan trọng thẩm mỹ Anti-Slop."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Fabulous_Rod",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/fabulous-rod.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/1/1a/Fabulous_Rod.png",
+      "youtubeVideoId": "059l2BglHlw",
+      "youtubeTitle": "Fabulous Rod #roblox #fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "rod-of-the-singularity",
+    "name": "Rod of the Singularity",
+    "category": "Endgame Permanent",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Hoàn thành chuỗi nhiệm vụ của Merlin tại Astral Observatory (ra mắt v1.98.0, không yêu cầu Level tối thiểu khi nhận quest). Vĩnh viễn.",
+      "levelRequirement": 0,
+      "wishEligible": true,
+      "wishNote": "Cần vĩnh viễn làm từ quest Merlin nên không nên đốt vé Santa's Wish — nhưng cực kỳ đáng tự cày vì bộ đột biến 10.618× và cơ chế Forced PS vô hạn theo thời gian."
+    },
+    "stats": {
+      "lureSpeed": "618%",
+      "luck": "287%",
+      "control": 0.08,
+      "resilience": "28%",
+      "maxKg": "inf",
+      "lineDistance": "618m",
+      "durability": 0,
+      "specialFlags": [
+        "+1% Forced PS/sec",
+        "-90% Bar Speed Inside",
+        "1.286x Final Weight Synergy",
+        "Custom UI"
+      ]
+    },
+    "passives": [
+      "Đột biến thiên văn siêu cao: 18.54% Singularity (10.618×), 20% Umbra (9×), 25.92% Nova (6×) — tổng 64.46% đột biến.",
+      "Bắt được cá Singularity hoặc Umbra sẽ nhân 1.286× Final Fish Weight!",
+      "Event Horizon (Trong thanh Control): cộng dồn +1% Forced Progress Speed mỗi giây và làm chậm tốc độ chạy thanh câu -90% (giữ cá cực chắc).",
+      "Event Horizon (Ngoài thanh Control): bị phạt -inf% Resilience ngay khi để cá thoát khỏi thanh — đòi hỏi bám cá chặt tuyệt đối!"
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở ở Lv 750 (thêm ở v2.03.0): phần thưởng tối thượng là skin Platinum Reverie.",
+      "skins": [
+        "Platinum Reverie"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Singularity",
+        "multiplier": 10.618,
+        "chance": "18.54% (1.286x Final Wt)"
+      },
+      {
+        "name": "Umbra",
+        "multiplier": 9.0,
+        "chance": "20% (1.286x Final Wt)"
+      },
+      {
+        "name": "Nova",
+        "multiplier": 6.0,
+        "chance": "25.92%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Herculean + Overclocked",
+        "Starforged Spirit + Sanctified"
+      ],
+      "moneyEvent": [
+        "Herculean + Sea Prince",
+        "Sea Overlord + Sea Prince"
+      ],
+      "afkMacro": [
+        "Không phù hợp AFK (trượt cá khỏi thanh là dính -inf% Resilience)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Gravitational Event Horizon / Golden Ratio (1.618) Astrophysics",
+      "visualStyleTags": [
+        "Minimalist Cosmic Geometry",
+        "Custom UI",
+        "Custom Animation",
+        "Event Horizon VFX"
+      ],
+      "slopRisk": "None",
+      "aestheticNotes": "Thiết kế lấy cảm hứng từ tỉ lệ vàng φ (618% Lure, 618m Line, 10.618×) và chân trời sự kiện hố đen cực kỳ tinh tế, sắc nét, không hề rối rắm."
+    },
+    "scores": {
+      "bossHunt": 8.4,
+      "moneyEvent": 8.9,
+      "afkMacro": 3.5,
+      "aesthetics": 9.1,
+      "wishValue": 3.5,
+      "overall": 7.5,
+      "tier": "A+"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.6/10",
+      "pros": [
+        "Combo đột biến Singularity (10.618×) + Umbra (9×) kèm nhân 1.286× Final Fish Weight giúp kiếm C$ cực kỳ ổn định.",
+        "Lure 618%, Luck 287%, dây 618m và cộng dồn +1% Forced Progress Speed mỗi giây khi giữ cá tốt.",
+        "Thiết kế hố đen chuẩn Anti-Slop cùng skin Mastery Platinum Reverie rất sang."
+      ],
+      "cons": [
+        "Trượt cá khỏi thanh là dính ngay -inf% Resilience, cực dễ đứt nhịp nếu mất tập trung hoặc gặp cá dịch chuyển.",
+        "Control gốc chỉ 0.08 và thanh bị hãm tốc độ -90% khi cá trong thanh nên rất kén tay."
+      ],
+      "summary": "Cần vĩnh viễn đẹp và tinh tế bậc nhất nửa cuối 2026 dành cho người chơi thích độ chính xác cao. Rất đáng làm quest Merlin để sở hữu."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Rod_of_the_Singularity",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/rod-of-the-singularity.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/6/63/Rod_of_the_Singularity.png",
+      "youtubeVideoId": "8S3teMDl4q0",
+      "youtubeTitle": "Obtaining NEW ROD OF THE SINGULARITY in Fisch!",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "tryhard-rod",
+    "name": "Tryhard Rod",
+    "category": "Endgame Permanent",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Hoàn thành chuỗi nhiệm vụ thử thách cực khó của NPC RoRed tại Roslit Volcano (yêu cầu Level 999, ra mắt v1.27.0). Vĩnh viễn.",
+      "levelRequirement": 999,
+      "wishEligible": true,
+      "wishNote": "Cần vĩnh viễn — chỉ nên cân nhắc nếu bạn muốn né quest RoRed cực ác mộng, nhưng nhìn chung vẫn nên giữ vé Santa's Wish cho cần Limited."
+    },
+    "stats": {
+      "lureSpeed": "80%",
+      "luck": "399%",
+      "control": -0.37,
+      "resilience": "-500%",
+      "maxKg": "999,999,999kg",
+      "lineDistance": "150m",
+      "durability": 200,
+      "specialFlags": [
+        "Lava",
+        "Noxious",
+        "Brine",
+        "Progress Speed +165%",
+        "Forced Progress +135%",
+        "100% Tryhard (10x)",
+        "Custom UI"
+      ]
+    },
+    "passives": [
+      "100% cơ hội áp đột biến Tryhard (10×) trên mọi con cá bắt qua minigame!",
+      "+165% Progress Speed và +135% Forced Progress Speed — chỉ số đục cá khóa tốc độ thuần lớn nhất toàn game!",
+      "Luck 399% cao nhất trong toàn bộ 45 cây cần + Durability 200 (Lava/Brine/Noxious).",
+      "Đánh đổi kinh hoàng: Control -0.37 (không thể hoạt động bình thường nếu thiếu Enchant tăng Control) và Resilience -500%."
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở ở Lv 1000 (câu 5,000 cá bằng Tryhard Rod): thưởng Golden Tryhard Rod Skin (cũng có skin Sabre of Elegance ở v2.11.0).",
+      "skins": [
+        "Golden Tryhard Rod",
+        "Sabre of Elegance",
+        "Mighty P"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Tryhard",
+        "multiplier": 10.0,
+        "chance": "100%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Herculean + Overclocked (BẮT BUỘC có Herculean mới câu được)",
+        "Controlled + Resilient"
+      ],
+      "moneyEvent": [
+        "Herculean + Sea Prince (không có phương án thay thế)"
+      ],
+      "afkMacro": [
+        "Tuyệt đối không thể AFK (Control -0.37, Resilience -500%)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Hardcore Sweat / High-Contrast Challenge Relic",
+      "visualStyleTags": [
+        "Custom UI",
+        "Minimal VFX",
+        "Prestige Sweat"
+      ],
+      "slopRisk": "Medium",
+      "aestheticNotes": "Ngoại hình gốc khá thô kiểu meme 'tryhard', nhưng skin mới Sabre of Elegance (v2.11.0) cải thiện thẩm mỹ lên rất nhiều."
+    },
+    "scores": {
+      "bossHunt": 9.2,
+      "moneyEvent": 8.6,
+      "afkMacro": 1.0,
+      "aesthetics": 6.2,
+      "wishValue": 4.0,
+      "overall": 6.7,
+      "tier": "A"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.0/10",
+      "pros": [
+        "+135% Forced Progress Speed & +165% Progress Speed + 100% đột biến 10× + Luck 399% — trần lý thuyết cực khủng.",
+        "Durability 200 câu được mọi hồ đặc biệt.",
+        "Nếu làm chủ được với Enchant Herculean, thời gian kéo Boss tính bằng giây."
+      ],
+      "cons": [
+        "Control -0.37 và Resilience -500% khiến thanh kéo bé tí và cá văng liên tục; gần như vô dụng nếu thiếu Enchant Herculean.",
+        "Cực kỳ áp lực khi chơi lâu, 0% khả năng AFK/Macro.",
+        "Lure gốc 80% cần mồi hỗ trợ."
+      ],
+      "summary": "Đúng như tên gọi: chỉ dành cho 'tryhard' đích thực thích thách thức phản xạ tối đa để đổi lấy +135% Forced Progress Speed và 100% đột biến 10×."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Tryhard_Rod",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/tryhard-rod.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/d/db/Tryhard_Rod.png",
+      "youtubeVideoId": "2tdT4S2DAzQ",
+      "youtubeTitle": "Tryhard Rod Showcase in Fisch... #fisch #robloxfisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "onirifalx",
+    "name": "Onirifalx",
+    "category": "Endgame Permanent",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Hoàn thành chuỗi nhiệm vụ cực khó của NPC Nick tại The Depths (yêu cầu Level 1000, ra mắt v1.37.0). Vĩnh viễn.",
+      "levelRequirement": 1000,
+      "wishEligible": true,
+      "wishNote": "Cần vĩnh viễn vẫn có thể cày từ NPC Nick. Tốc độ kéo cực nhanh nhưng -inf% Resilience rất kén người chơi — không ưu tiên bằng cần Limited khi Wish."
+    },
+    "stats": {
+      "lureSpeed": "777%",
+      "luck": "277%",
+      "control": 0.17,
+      "resilience": "-inf%",
+      "maxKg": "inf",
+      "lineDistance": "777m",
+      "durability": 200,
+      "specialFlags": [
+        "Lava",
+        "Noxious",
+        "Brine",
+        "Disturbance +4",
+        "Progress Speed +70% to +120%",
+        "30% +30% Start Progress",
+        "Custom UI"
+      ]
+    },
+    "passives": [
+      "Lure 777%, dây 777m, Durability 200 (Lava/Brine/Noxious), +70% Progress Speed gốc.",
+      "30% cơ hội nhận ngay +30% Progress ở đầu minigame.",
+      "Cộng dồn theo Perfect Catch: mỗi lần Perfect Catch nhận +5% Progress Speed (tối đa +50%, tổng +120% PS) nhưng đồng thời giảm -0.01 Control (tối đa -0.1 Control).",
+      "Đột biến: 50% Levitas (5×), 7% Sacratus (7×), 3% Puritas (8.7×).",
+      "Resilience -inf%: cá di chuyển với biên độ hỗn loạn tối đa trên thanh kéo!"
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở ở Lv 1000: thưởng Golden Onirifalx Skin (cũng có skin Skeleton Scythe).",
+      "skins": [
+        "Golden Onirifalx",
+        "Skeleton Scythe"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Puritas",
+        "multiplier": 8.7,
+        "chance": "3%"
+      },
+      {
+        "name": "Sacratus",
+        "multiplier": 7.0,
+        "chance": "7%"
+      },
+      {
+        "name": "Levitas",
+        "multiplier": 5.0,
+        "chance": "50%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Piercing + Overclocked",
+        "Herculean + Piercing"
+      ],
+      "moneyEvent": [
+        "Piercing + Sea Prince",
+        "Herculean + Sea Prince"
+      ],
+      "afkMacro": [
+        "Không thể AFK (Resilience -inf%)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Dream-Void Crescent Scythe / Minimalist Monochrome Blade",
+      "visualStyleTags": [
+        "Sleek Scythe",
+        "Custom UI",
+        "Monochrome Elegance"
+      ],
+      "slopRisk": "None",
+      "aestheticNotes": "Một trong những lưỡi hái có đường cong sắc sảo và tối giản nhất Fisch: phối sắc trắng-xám mộng ảo lạnh lùng, hoàn toàn không bị hiệu ứng neon thừa."
+    },
+    "scores": {
+      "bossHunt": 8.6,
+      "moneyEvent": 7.8,
+      "afkMacro": 1.8,
+      "aesthetics": 9.0,
+      "wishValue": 4.3,
+      "overall": 6.9,
+      "tier": "A"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.4/10",
+      "pros": [
+        "Lure 777% + +70% đến +120% Progress Speed + 30% khởi đầu +30% Progress cho nhịp kéo nhanh chóng mặt.",
+        "Control 0.17 (rộng hơn Tryhard rất nhiều) giúp người chơi giỏi vẫn kiểm soát được dù Resilience -inf%.",
+        "Ngoại hình lưỡi hái cực kỳ thanh lịch và Durability 200."
+      ],
+      "cons": [
+        "Resilience -inf% cực kỳ mệt mỏi khi kéo lâu hoặc gặp cá siêu hung hãn.",
+        "Hệ số đột biến chủ lực Levitas chỉ 5× (50%) nên C$/giờ thua xa mặt bằng Endgame 2026.",
+        "Không có Forced Progress Speed."
+      ],
+      "summary": "Biểu tượng tốc độ và thẩm mỹ tối giản của kỷ nguyên cũ, vẫn rất sướng tay khi gắn Piercing nhưng đã bị nhóm Halibut/Masterline/Black Fairy vượt mặt về C$ và Forced PS."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Onirifalx",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/onirifalx.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/e/e9/Onirifalx.png",
+      "youtubeVideoId": "B-IK5ewaI-U",
+      "youtubeTitle": "Losing My MIND Obtaining the BEST ROD in Fisch.. (Onirifalx)",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "hades-soul-scythe",
+    "name": "Hades' Soul-Scythe",
+    "category": "Endgame Permanent",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Mua tại Hades' Underworld of Indefinite với 25,000,000 C$ (yêu cầu Level 750, 100% Bestiary vùng Hades, 100 Wisps và 25 Dark Wisps). Vĩnh viễn.",
+      "levelRequirement": 750,
+      "wishEligible": true,
+      "wishNote": "Cần vĩnh viễn mua được tại vùng Hades (25M C$), không nên tốn vé Santa's Wish."
+    },
+    "stats": {
+      "lureSpeed": "200%",
+      "luck": "250%",
+      "control": 0.1,
+      "resilience": "10%",
+      "maxKg": "inf",
+      "lineDistance": "120m",
+      "durability": 0,
+      "specialFlags": [
+        "Disturbance +5",
+        "10% Instant Catch",
+        "Curse Meter (11.1x +50% Wt)",
+        "+25% Fish Weight"
+      ]
+    },
+    "passives": [
+      "+25% Fish Weight gốc (thêm ở bản buff v1.99.0), 40% đột biến Soultouched (7.5× — buff từ 20% lên 40% ở v1.99.0).",
+      "10% cơ hội nhận ngay +100% Progress (Instant Catch) ở đầu minigame!",
+      "Thanh Curse Meter: tích +6% mỗi Perfect Cast, +5% mỗi lượt câu, +10% mỗi Perfect Catch (-10% nếu đứt dây). Khi đầy 100%: chắc chắn 100% áp đột biến Hades' Curse (11.1×), +50% Fish Weight bổ sung và kích hoạt hiệu ứng hỗ trợ kéo (đổi lại -50% Resilience)."
+    ],
+    "mastery": {
+      "hasMastery": false,
+      "summary": "Chưa có Rod Mastery riêng.",
+      "skins": []
+    },
+    "mutations": [
+      {
+        "name": "Hades' Curse (Full Meter)",
+        "multiplier": 11.1,
+        "chance": "100% when Curse Meter full"
+      },
+      {
+        "name": "Soultouched",
+        "multiplier": 7.5,
+        "chance": "40%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Starforged Spirit + Sanctified",
+        "Herculean + Overclocked"
+      ],
+      "moneyEvent": [
+        "Herculean + Sea Prince",
+        "Sea Overlord + Sea Prince"
+      ],
+      "afkMacro": [
+        "Herculean + Resilient (cần bù Resilience khi nổ Curse Meter)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Underworld Hades Scythe / Spectral Obsidian",
+      "visualStyleTags": [
+        "Underworld Scythe",
+        "Spectral Flame VFX",
+        "Dark Palette"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Lưỡi hái địa ngục sắc nét với bảng màu lam-đen âm phủ tiết chế, mang thần thái uy nghiêm chuẩn vùng Wrath of Olympus."
+    },
+    "scores": {
+      "bossHunt": 7.9,
+      "moneyEvent": 8.9,
+      "afkMacro": 5.0,
+      "aesthetics": 8.5,
+      "wishValue": 3.4,
+      "overall": 7.6,
+      "tier": "S"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.4/10",
+      "pros": [
+        "Bản buff v1.99.0 đưa Hades' Soul-Scythe lên tầm cao mới: 40% Soultouched (7.5×), +25% Fish Weight và tích Curse Meter nhanh gấp đôi.",
+        "Khi nổ Curse Meter: 100% Hades' Curse (11.1×) + tổng +75% Fish Weight mang lại cú nổ tiền C$ cực đã.",
+        "10% Instant Catch + Lure 200% + Disturbance +5."
+      ],
+      "cons": [
+        "Resilience gốc chỉ 10% (rớt xuống -40% khi đầy Curse Meter) và Control 0.1 khá khó chịu.",
+        "Không có Durability câu Lava/Brine và chưa có Forced Progress Speed."
+      ],
+      "summary": "Cây cần giá 25M C$ cực chất ở vùng Hades để cày tiền trước khi lên tới Olympian Godbreaker."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Hades%27_Soul-Scythe",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/hades-soul-scythe.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/0/0d/Hades%27_Soul-Scythe.png",
+      "youtubeVideoId": "fjCZopq6fmE",
+      "youtubeTitle": "HADES'S SOUL-SCYTHE Is INSANE In Fisch! #fisch #roblox",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "ruinous-oath",
+    "name": "Ruinous Oath",
+    "category": "Endgame Permanent",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Mua tại Crimson Cavern với 5,000,000 C$ (yêu cầu Level 750 và 100% Sparkling/Shiny Bestiary vùng Crimson Cavern). Vĩnh viễn.",
+      "levelRequirement": 750,
+      "wishEligible": true,
+      "wishNote": "Cần vĩnh viễn giá chỉ 5M C$ — tự cày cực lời, không cần tiêu vé Santa's Wish."
+    },
+    "stats": {
+      "lureSpeed": "95%",
+      "luck": "300%",
+      "control": 0.08,
+      "resilience": "25%",
+      "maxKg": "inf",
+      "lineDistance": "150m",
+      "durability": 0,
+      "specialFlags": [
+        "Disturbance +4",
+        "15% +60% Start Progress",
+        "Escalating Slashes",
+        "Perfect Catch Synergy"
+      ]
+    },
+    "passives": [
+      "25% đột biến Mastered (8×) và 15% cơ hội nhận ngay +60% Progress ở đầu minigame.",
+      "Escalating Slashes: Khởi điểm 5% mỗi 0.25s chém +2% Progress (cooldown 0.6s), tỉ lệ chém tăng thêm +8% mỗi giây trôi qua (càng kéo lâu chém càng dồn dập).",
+      "Cơ chế Perfect Catch tăng cường hệ số đột biến/phần thưởng trong Crimson Cavern và Rod Mastery."
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở ở Lv 1000 (câu 1,000 cá Mastered): thưởng Golden Ruinous Oath Skin (kèm skin Onslaught và Tokyo Fury ở v2.11.0).",
+      "skins": [
+        "Golden Ruinous Oath",
+        "Onslaught",
+        "Tokyo Fury"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Mastered",
+        "multiplier": 8.0,
+        "chance": "25%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Starforged Spirit + Sanctified",
+        "Herculean + Overclocked"
+      ],
+      "moneyEvent": [
+        "Herculean + Sea Prince",
+        "Sea Overlord + Sea Prince"
+      ],
+      "afkMacro": [
+        "Herculean + Resilient"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Crimson Oath Blade / Dark Ruby Katana-Rod",
+      "visualStyleTags": [
+        "Crimson Silhouette",
+        "Custom Animation",
+        "Slash VFX"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Ngoại hình thanh kiếm thệ ước đỏ thẫm gọn gàng, đi kèm bộ skin rất đẹp như Tokyo Fury (v2.11.0) và Onslaught."
+    },
+    "scores": {
+      "bossHunt": 8.0,
+      "moneyEvent": 8.2,
+      "afkMacro": 5.8,
+      "aesthetics": 8.3,
+      "wishValue": 3.0,
+      "overall": 7.6,
+      "tier": "S"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.4/10",
+      "pros": [
+        "Giá chỉ 5,000,000 C$ nhưng sở hữu Luck 300%, 15% khởi đầu +60% Progress và đột biến Mastered 8×.",
+        "Tỉ lệ chém tăng +8%/giây rất hữu dụng khi kéo cá dai máu.",
+        "Có Rod Mastery và skin Tokyo Fury đẹp mắt."
+      ],
+      "cons": [
+        "Yêu cầu 100% Shiny/Sparkling Bestiary Crimson Cavern khá tốn công.",
+        "Control 0.08 hẹp và nhát chém không có Stun."
+      ],
+      "summary": "Cây cần 'giá rẻ chất lượng cao' ở mốc Level 750 — bước đệm cực tốt trước khi tiến lên Verdant Oath, Requiem hay Olympian Godbreaker."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Ruinous_Oath",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/ruinous-oath.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/d/d0/Ruinous_Oath.png",
+      "youtubeVideoId": "Eg63oz4Ph04",
+      "youtubeTitle": "RUINOUS OATH is Still A Very OP Rod! 🎣 #roblox #fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "verdant-oath",
+    "name": "Verdant Oath",
+    "category": "Endgame Permanent",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Mua tại Verdant Pocket (Living Garden) với 12,500,000 C$ (yêu cầu Level 1000 và 100% Bestiary Toxic Grove, Living Garden & Nectar Den). Vĩnh viễn.",
+      "levelRequirement": 1000,
+      "wishEligible": true,
+      "wishNote": "Cần vĩnh viễn giá 12.5M C$ rất khỏe sau bản buff v1.99.0 — nên tự cày thay vì dùng vé Santa's Wish."
+    },
+    "stats": {
+      "lureSpeed": "95%",
+      "luck": "300%",
+      "control": 0.1,
+      "resilience": "75%",
+      "maxKg": "inf",
+      "lineDistance": "150m",
+      "durability": 150,
+      "specialFlags": [
+        "Lava",
+        "Noxious",
+        "Progress Speed +35%",
+        "Forced Progress +15%",
+        "Freeze Fish @ 70%",
+        "Custom UI"
+      ]
+    },
+    "passives": [
+      "Luck 300%, Resilience 75%, Durability 150 (câu được cả Lava lẫn Noxious Fluid!), +35% Progress Speed và +15% Forced Progress Speed.",
+      "20% cơ hội nhận ngay +60% Progress ở đầu minigame.",
+      "Đột biến: 40% Blossomed (4.6×); đặc biệt khi Perfect Catch chắc chắn 100% áp đột biến Verdant (9.5×)!",
+      "Đóng băng cá ở 70% Progress (buff cực lớn ở v1.99.0): dừng hẳn chuyển động cá khi đạt 70% (vẫn cho phép chém bình thường), dù đầu minigame thanh kéo có cơ chế phân tách đòi hỏi làm quen."
+    ],
+    "mastery": {
+      "hasMastery": false,
+      "summary": "Chưa có Rod Mastery riêng (đã có skin Chromancer).",
+      "skins": [
+        "Chromancer"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Verdant (Perfect Catch)",
+        "multiplier": 9.5,
+        "chance": "100% on Perfect Catch"
+      },
+      {
+        "name": "Blossomed",
+        "multiplier": 4.6,
+        "chance": "40%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Starforged Spirit + Sanctified",
+        "Herculean + Overclocked"
+      ],
+      "moneyEvent": [
+        "Herculean + Sea Prince",
+        "Sea Overlord + Sea Prince"
+      ],
+      "afkMacro": [
+        "Herculean + Swift (cơ chế tách thanh đầu game kém tối ưu cho macro)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Living Garden Botanical Relic / Emerald Thorn Blade",
+      "visualStyleTags": [
+        "Botanical Silhouette",
+        "Custom UI",
+        "Custom Animation",
+        "Emerald VFX"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Tông xanh lục bảo thiên nhiên thanh mát, có cả Custom UI lẫn Animation riêng, mang chất rừng nguyên sinh rõ nét mà không lòe loẹt."
+    },
+    "scores": {
+      "bossHunt": 8.9,
+      "moneyEvent": 8.7,
+      "afkMacro": 6.4,
+      "aesthetics": 8.6,
+      "wishValue": 3.6,
+      "overall": 8.2,
+      "tier": "S"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.8/10",
+      "pros": [
+        "100% đột biến Verdant (9.5×) mỗi khi Perfect Catch + Resilience 75% giúp việc giữ Perfect Catch cực kỳ dễ dàng.",
+        "+15% Forced Progress Speed + 20% khởi đầu +60% Progress + đóng băng cá từ mốc 70% (v1.99.0) khiến kéo Boss siêu an toàn.",
+        "Durability 150 câu được Lava và Noxious Fluid, giá chỉ 12.5M C$."
+      ],
+      "cons": [
+        "Cơ chế tách thanh ở đầu minigame cần vài phút làm quen và không thân thiện với macro đơn giản.",
+        "Đòi hỏi 100% 3 Bestiary vùng Lost Jungle / Living Garden."
+      ],
+      "summary": "Bản nâng cấp xuất sắc của Ruinous Oath và là một trong những cần vĩnh viễn đáng tiền nhất mốc Level 1000."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Verdant_Oath",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/verdant-oath.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/5/54/Verdant_Oath.png",
+      "youtubeVideoId": "ilTlz3gLemA",
+      "youtubeTitle": "Cách Lấy Cần Câu Verdant Oath🌿Và Cần Secret Trong Update Lost Jungle Fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "ethereal-prism-rod",
+    "name": "Ethereal Prism Rod",
+    "category": "Endgame Permanent",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Mua tại Calm Zone với 3,500,000 C$ (yêu cầu Level 250 và 100% Bestiary Calm Zone). Vĩnh viễn.",
+      "levelRequirement": 250,
+      "wishEligible": true,
+      "wishNote": "Cần vĩnh viễn giá 3.5M C$ ở mốc Lv 250 — tuyệt đối không dùng vé Santa's Wish, hãy tự mua để làm máy cày tiền mid-to-endgame."
+    },
+    "stats": {
+      "lureSpeed": "95%",
+      "luck": "195%",
+      "control": 0.25,
+      "resilience": "40%",
+      "maxKg": "250,000kg",
+      "lineDistance": "70m",
+      "durability": 0,
+      "specialFlags": [
+        "Progress Speed +35%",
+        "0.25 Control (55% Bar)",
+        "60% Prism/Prismize"
+      ]
+    },
+    "passives": [
+      "+35% Progress Speed (được buff từ +20% lên +35% ở bản v1.99.0!).",
+      "50% cơ hội đột biến Prismize (6.5×) và 10% cơ hội đột biến Prism (8× — mới bổ sung ở v1.99.0), tổng 60% tỉ lệ đột biến giá trị cao không cần điều kiện.",
+      "Không có bất kỳ minigame phụ hay cơ chế gây nhiễu nào — hoàn hảo 100% cho cắm AFK."
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở sớm ở Lv 100: thưởng Golden Ethereal Prism Rod Skin.",
+      "skins": [
+        "Golden Ethereal Prism Rod"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Prism",
+        "multiplier": 8.0,
+        "chance": "10%"
+      },
+      {
+        "name": "Prismize",
+        "multiplier": 6.5,
+        "chance": "50%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Overclocked + Piercing",
+        "Momentum + Resilient"
+      ],
+      "moneyEvent": [
+        "Momentum + Sea Prince",
+        "Sea Overlord + Sea Prince"
+      ],
+      "afkMacro": [
+        "Sea Overlord + Sea Prince",
+        "Blessed Song + Steady"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Refractive Crystal Prism / Clean Faceted Glass",
+      "visualStyleTags": [
+        "Faceted Crystal",
+        "Minimal VFX",
+        "Clean Silhouette"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Thiết kế khối pha lê khúc xạ gọn gàng, cổ điển, không chói lóa dù mang chủ đề lăng kính."
+    },
+    "scores": {
+      "bossHunt": 6.8,
+      "moneyEvent": 8.4,
+      "afkMacro": 9.1,
+      "aesthetics": 7.6,
+      "wishValue": 1.8,
+      "overall": 7.9,
+      "tier": "S"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.9/10",
+      "pros": [
+        "Ông hoàng cày tiền AFK tầm trung-cao ở mốc Level 250 / 3.5M C$ sau bản buff v1.99.0 (+35% PS & 10% Prism 8×).",
+        "Control 0.25 + Resilience 40% + Lure 95% giúp cắm macro 24/7 cực kỳ ổn định và ít lỗi.",
+        "Rod Mastery mở rất sớm (Lv 100)."
+      ],
+      "cons": [
+        "Giới hạn Max Kg 250,000kg và Luck 195% hụt hơi khi lên các vùng Boss Endgame 2026.",
+        "Không có Forced Progress Speed hay Durability."
+      ],
+      "summary": "Vẫn là một trong những khoản đầu tư 3.5M C$ sinh lời nhanh và nhàn nhất Fisch để gom tiền mua các cần 12M–50M C$."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Ethereal_Prism_Rod",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/ethereal-prism-rod.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/d/d2/Ethereal_Prism_Rod.png",
+      "youtubeVideoId": "xwm3zi0u-8w",
+      "youtubeTitle": "Is the ETHEREAL PRISM ROD Worth it!? #shorts @DapperFellas",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "seraphic-rod",
+    "name": "Seraphic Rod",
+    "category": "Endgame Permanent",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Nhận miễn phí tự động khi đạt mốc Level 1000 (Regionless Leveling Reward, thưởng 15,000 XP Rod Journal). Vĩnh viễn.",
+      "levelRequirement": 1000,
+      "wishEligible": true,
+      "wishNote": "Cần thưởng miễn phí khi lên Level 1000 — KHÔNG BAO GIỜ dùng vé Santa's Wish cho cây này!"
+    },
+    "stats": {
+      "lureSpeed": "100%",
+      "luck": "225%",
+      "control": 0.25,
+      "resilience": "20%",
+      "maxKg": "inf",
+      "lineDistance": "160m",
+      "durability": 0,
+      "specialFlags": [
+        "Disturbance +3",
+        "+40% Start Progress (3s)",
+        "Forced Progress +8%",
+        "Free @ Lv 1000"
+      ]
+    },
+    "passives": [
+      "Tự động bơm +40% Progress trong 3 giây đầu tiên của mọi minigame (bất chấp cá khó kéo).",
+      "+8% Forced Progress Speed vĩnh viễn + Lure 100% + Control 0.25.",
+      "Đột biến thiên thần: 35% Blessed (8.5×) và 10% Heavenly (6×)."
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở ở Lv 1000: phần thưởng tối thượng là skin Biblically Accurate Seraphic Rod (kèm skin mới Chapel's Iceblade ở v2.14.0).",
+      "skins": [
+        "Biblically Accurate Seraphic Rod",
+        "Chapel's Iceblade"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Blessed",
+        "multiplier": 8.5,
+        "chance": "35%"
+      },
+      {
+        "name": "Heavenly",
+        "multiplier": 6.0,
+        "chance": "10%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Overclocked + Piercing",
+        "Starforged Spirit + Sanctified"
+      ],
+      "moneyEvent": [
+        "Sea Overlord + Sea Prince",
+        "Blessed Song + Greed"
+      ],
+      "afkMacro": [
+        "Sea Overlord + Mystical",
+        "Steady + Sea Prince"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Angelic Seraphim Spear / Ivory & Gold Halo",
+      "visualStyleTags": [
+        "Angelic Silhouette",
+        "Custom Animation",
+        "Visual Rework",
+        "Halo VFX"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Sau đợt rework đồ họa & thêm Animation ở v2.10.0 cùng skin Biblically Accurate / Chapel's Iceblade (v2.14.0), Seraphic Rod trông thanh thoát và uy nghi hơn xưa rất nhiều."
+    },
+    "scores": {
+      "bossHunt": 8.0,
+      "moneyEvent": 8.3,
+      "afkMacro": 9.0,
+      "aesthetics": 8.5,
+      "wishValue": 1.0,
+      "overall": 8.4,
+      "tier": "S+"
+    },
+    "communityVerdict": {
+      "approvalRating": "9.0/10",
+      "pros": [
+        "Hoàn toàn miễn phí ở Level 1000 nhưng sở hữu Control 0.25, +40% Progress đầu lượt và +8% Forced Progress Speed.",
+        "35% Blessed (8.5×) kết hợp lối chơi thuần thụ động giúp cắm AFK cực khỏe và ổn định.",
+        "Skin Mastery Biblically Accurate & Chapel's Iceblade (v2.14.0) rất đẹp."
+      ],
+      "cons": [
+        "Resilience gốc 20% hơi thấp khi gặp cá giật mạnh.",
+        "Không có Durability câu Lava/Brine và Luck 225% thấp hơn dàn cần 50M C$."
+      ],
+      "summary": "Cây cần quốc dân miễn phí đỉnh nhất khi chạm mốc Level 1000 — làm tốt mọi vai trò từ AFK, farm C$ tới hỗ trợ đục Boss nhẹ."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Seraphic_Rod",
+      "https://fischipedia.org/wiki/Version_2.14.0"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/seraphic-rod.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/6/6f/Seraphic_Rod.png",
+      "youtubeVideoId": "cdxccGVVTWk",
+      "youtubeTitle": "Showcasing Visual Reworked Seraphic Rod in Fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "wind-elemental",
+    "name": "Wind Elemental",
+    "category": "Endgame Permanent",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Hoàn thành chuỗi nhiệm vụ của NPC Wind Master tại Glacial Grotto (yêu cầu Level 800, ra mắt v1.52.0). Vĩnh viễn.",
+      "levelRequirement": 800,
+      "wishEligible": true,
+      "wishNote": "Cần vĩnh viễn làm từ quest Wind Master (Lv 800) — tự làm quest không quá khó, không nên dùng vé Santa's Wish."
+    },
+    "stats": {
+      "lureSpeed": "555%",
+      "luck": "255%",
+      "control": 0.055,
+      "resilience": "55%",
+      "maxKg": "inf",
+      "lineDistance": "555m",
+      "durability": 0,
+      "specialFlags": [
+        "+30% Start Progress",
+        "Windy +50% PS",
+        "Omni-Elemental Mastery Mode",
+        "+45% Hidden Luck"
+      ]
+    },
+    "passives": [
+      "Tự động tặng +30% Progress ngay đầu minigame + +45% Luck thụ động (nâng tổng Luck thực lên 300%) + Lure 555%.",
+      "30% cơ hội đột biến Breezed (8.6×).",
+      "Khi thời tiết Windy: +50% Progress Speed và tăng thêm +20% cơ hội Breezed (tổng 50% Breezed 8.6×!).",
+      "Omni-Elemental Mode (mở khóa qua Rod Mastery, buff ở v2.03.0): chuyển đổi chế độ chia đều 20% cơ hội cho Breezed, Terra, Ignited và Stormy!"
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở ở Lv 800: mở khóa chế độ Omni-Elemental Mode cực mạnh (tăng tỉ lệ cả 4 nguyên tố lên 20% ở v2.03.0).",
+      "skins": [
+        "Omni-Elemental Mode Unlock"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Breezed",
+        "multiplier": 8.6,
+        "chance": "30% (50% in Windy)"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Herculean + Overclocked",
+        "Controlled + Piercing"
+      ],
+      "moneyEvent": [
+        "Greed + Sea Prince",
+        "Herculean + Sea Prince"
+      ],
+      "afkMacro": [
+        "Herculean + Steady"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Zephyr Elemental Staff / Air Current Minimalist",
+      "visualStyleTags": [
+        "Airy Silhouette",
+        "Zero Visual Clutter",
+        "Clean Elemental"
+      ],
+      "slopRisk": "None",
+      "aestheticNotes": "Ngoại hình nguyên tố gió cực kỳ tối giản, không bị nhồi nhét hiệu ứng nặng mắt."
+    },
+    "scores": {
+      "bossHunt": 7.8,
+      "moneyEvent": 8.5,
+      "afkMacro": 7.0,
+      "aesthetics": 7.7,
+      "wishValue": 2.9,
+      "overall": 7.8,
+      "tier": "S"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.4/10",
+      "pros": [
+        "Lure 555% + +30% Progress khởi đầu + Resilience 55% + tổng 300% Luck cho tốc độ farm cực nhanh.",
+        "Trong thời tiết Windy đạt 50% Breezed (8.6×) và +50% Progress Speed, kiếm C$ cực khỏe.",
+        "Chế độ Mastery Omni-Elemental nâng độ đa dụng lên rất cao."
+      ],
+      "cons": [
+        "Control gốc chỉ 0.055 khá nhỏ, gần như cần gắn Herculean để chơi thoải mái.",
+        "Không có Forced Progress Speed hay Durability câu Lava/Brine."
+      ],
+      "summary": "Một trong những cây cần quest vĩnh viễn bị đánh giá thấp nhất mốc Lv 800 — tốc độ câu nhanh điên đảo và cực ngon khi tận dụng Wind Totem."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Wind_Elemental",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/wind-elemental.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/f/fe/Wind_Elemental.png",
+      "youtubeVideoId": "RxqVNEhyUh8",
+      "youtubeTitle": "WIND ELEMENTAL ROD QUEST IS EZ 😼 (ima pro gambler) #fisch #roblox #robloxshorts #gaming #robloxmemes",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "kraken-rod",
+    "name": "Kraken Rod",
+    "category": "Mid-to-Late Meta",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Mua tại Atlantis với giá 950,000 C$ (yêu cầu Level 180 và mở khóa Kraken Pool). Vĩnh viễn.",
+      "levelRequirement": 180,
+      "wishEligible": true,
+      "wishNote": "Cần Mid-game vĩnh viễn giá dưới 1M C$ — tuyệt đối không dùng Santa's Wish."
+    },
+    "stats": {
+      "lureSpeed": "60%",
+      "luck": "185%",
+      "control": 0.2,
+      "resilience": "15%",
+      "maxKg": "115,000kg",
+      "lineDistance": "60m",
+      "durability": 0,
+      "specialFlags": [
+        "Disturbance +2",
+        "20% Dup (PB3 Bypass)",
+        "Every 5th Catch: Leg/Myth/Exotic"
+      ]
+    },
+    "passives": [
+      "10% cơ hội đột biến Tentacle Surge (7.8×).",
+      "20% cơ hội nhân đôi trực tiếp con cá vừa câu — xuyên qua cả Passive-Block Cấp 3!",
+      "Mỗi 5 lượt câu thành công tự động tặng 1 con cá Legendary, Mythical hoặc Exotic ngẫu nhiên từ bộ sưu tập Bestiary."
+    ],
+    "mastery": {
+      "hasMastery": false,
+      "summary": "Chưa có Rod Mastery riêng.",
+      "skins": []
+    },
+    "mutations": [
+      {
+        "name": "Tentacle Surge",
+        "multiplier": 7.8,
+        "chance": "10%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Hasty + Resilient",
+        "Swift + Overclocked"
+      ],
+      "moneyEvent": [
+        "Hasty + Sea Prince",
+        "Quantum + Sea Prince"
+      ],
+      "afkMacro": [
+        "Hasty + Resilient"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Abyssal Kraken Tentacle / Atlantis Relic",
+      "visualStyleTags": [
+        "Nautical Tentacle",
+        "Clean Model",
+        "Zero Clutter"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Ngoại hình xúc tu thủy quái Atlantis gọn gàng, nhận diện rõ ràng."
+    },
+    "scores": {
+      "bossHunt": 5.5,
+      "moneyEvent": 7.3,
+      "afkMacro": 7.4,
+      "aesthetics": 7.2,
+      "wishValue": 1.0,
+      "overall": 6.7,
+      "tier": "A"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.0/10",
+      "pros": [
+        "20% nhân đôi cá xuyên Passive-Block 3 ở mức giá chỉ 950,000 C$ (đã giảm giá từ 1.33M C$).",
+        "Mỗi 5 lượt tặng 1 cá Legendary/Mythical/Exotic giúp người chơi Mid-game gom tiền và Bestiary cực nhanh.",
+        "Control 0.2 dễ làm quen."
+      ],
+      "cons": [
+        "Lure gốc 60% rất chậm nếu thiếu Enchant Hasty hoặc mồi nhanh.",
+        "Resilience 15% và Max Kg 115,000kg không gánh nổi cá Endgame."
+      ],
+      "summary": "Cây cần giá mềm dưới 1M C$ có nội tại nhân đôi xuyên PB3 cực hiếm — rất đáng mua ở mốc Level 180."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Kraken_Rod",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/kraken-rod.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/e/e3/Kraken_Rod.png",
+      "youtubeVideoId": "w09PVIUw_C4",
+      "youtubeTitle": "KRAKEN rod just got a MASSIVE BUFF 😱",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "pinions-aria",
+    "name": "Pinion's Aria",
+    "category": "Mid-to-Late Meta",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Hoàn thành chuỗi nhiệm vụ của Mysterious Songstress tại Crystal Cove (yêu cầu Level 424, ra mắt v1.72.0). Vĩnh viễn.",
+      "levelRequirement": 424,
+      "wishEligible": true,
+      "wishNote": "Cần vĩnh viễn — vua cày Level/XP số 1 game hiện tại! Nên tự làm quest Crystal Cove thay vì tốn vé Wish."
+    },
+    "stats": {
+      "lureSpeed": "142%",
+      "luck": "242%",
+      "control": 0.0,
+      "resilience": "4.2%",
+      "maxKg": "inf",
+      "lineDistance": "342m",
+      "durability": 200,
+      "specialFlags": [
+        "Lava",
+        "Noxious",
+        "Brine",
+        "2.42x XP on Perfect Catch",
+        "Forced Progress +7%",
+        "+100% Bar Speed",
+        "Custom UI"
+      ]
+    },
+    "passives": [
+      "VUA CÀY XP: Khi Perfect Catch nhận tới 2.42× XP (thay vì 1.5× mặc định) — kết hợp Clever + Wise để cày lên Lv 1000 nhanh nhất game!",
+      "+10% Starting Progress, +15% Progress Speed, +7% Forced Progress Speed, +100% tốc độ chạy thanh câu, Durability 200 (Lava/Brine/Noxious).",
+      "42% cơ hội đột biến Harmonized (4.2×) và +14.2% cơ hội Shiny (1.85×).",
+      "Lưu ý cân bằng: mọi nguồn tăng Control từ bên ngoài bị giảm 50% hiệu lực."
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở ở Lv 800: thưởng Golden Pinion's Aria Skin (cũng có skin Nessiegg ở v2.09.0).",
+      "skins": [
+        "Golden Pinion's Aria",
+        "Nessiegg"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Harmonized",
+        "multiplier": 4.2,
+        "chance": "42%"
+      },
+      {
+        "name": "Shiny Bonus",
+        "multiplier": 1.85,
+        "chance": "+14.2%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Overclocked + Piercing",
+        "Starforged Spirit + Sanctified"
+      ],
+      "moneyEvent": [
+        "Clever + Wise (Meta cày XP chuẩn trên r/FischRoblox)",
+        "Sea Overlord + Sea Prince"
+      ],
+      "afkMacro": [
+        "Clever + Wise (cần tập trung Perfect Catch, không tối ưu AFK do Control 0 & Res 4.2%)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Feathered Songbird Harp / Crystal Aria",
+      "visualStyleTags": [
+        "Musical Feather Motif",
+        "Custom UI",
+        "Custom Animation",
+        "Refined VFX"
+      ],
+      "slopRisk": "None",
+      "aestheticNotes": "Ngoại hình lông vũ nhạc cụ thanh mảnh, cực sạch sẽ và giàu cảm xúc âm nhạc, vừa có bộ animation mới ở v2.10.0."
+    },
+    "scores": {
+      "bossHunt": 7.1,
+      "moneyEvent": 7.9,
+      "afkMacro": 4.5,
+      "aesthetics": 8.8,
+      "wishValue": 2.8,
+      "overall": 7.0,
+      "tier": "A+"
+    },
+    "communityVerdict": {
+      "approvalRating": "9.0/10",
+      "pros": [
+        "Meta cày XP / leo Level 1000 số 1 toàn game nhờ 2.42× XP mỗi Perfect Catch kết hợp Clever + Wise.",
+        "Durability 200 câu được Lava/Brine/Noxious ngay từ mốc Level 424 + +7% Forced Progress Speed.",
+        "Lure 142%, Luck 242%, +14.2% Shiny cực kỳ đa năng."
+      ],
+      "cons": [
+        "Control 0.0 (và mọi buff Control bên ngoài bị cắt 50%) + Resilience 4.2% đòi hỏi tay kéo chuẩn.",
+        "Đột biến Harmonized chỉ nhân 4.2× nên thiên về XP & Shiny hơn là farm C$ thuần."
+      ],
+      "summary": "Bắt buộc phải sở hữu trên hành trình leo từ Lv 424 lên Lv 1000 để mở khóa các cần Endgame và Mastery."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Pinion%27s_Aria",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/pinions-aria.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/5/59/Pinion%27s_Aria.png",
+      "youtubeVideoId": "xBE9wV0TtrA",
+      "youtubeTitle": "This NEW ROD is WAY TOO FUN!! (Pinion's Aria) #fisch #roblox #robloxshorts #robloxmemes #guide",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "great-rod-of-oscar",
+    "name": "Great Rod of Oscar",
+    "category": "Mid-to-Late Meta",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Mua tại khu vực Ocean với giá 2,500,000 C$ (yêu cầu Level 250, ra mắt v1.31.0). Vĩnh viễn.",
+      "levelRequirement": 250,
+      "wishEligible": true,
+      "wishNote": "Cần vĩnh viễn mua thẳng bằng 2.5M C$ — tuyệt đối không dùng Santa's Wish."
+    },
+    "stats": {
+      "lureSpeed": "95%",
+      "luck": "280%",
+      "control": 0.1,
+      "resilience": "20%",
+      "maxKg": "100,000kg",
+      "lineDistance": "150m",
+      "durability": 0,
+      "specialFlags": [
+        "1.35x XP Passive",
+        "Progress Speed +30%",
+        "280% Luck @ Lv 250"
+      ]
+    },
+    "passives": [
+      "1.35× XP thụ động trên mọi con cá (không cần Perfect Catch như Pinion's Aria — cắm AFK cày XP cực ngon!).",
+      "+30% Progress Speed và Luck gốc 280% cực cao ở mốc Level 250.",
+      "20% cơ hội đột biến Oscar (6.4× — được buff mạnh từ 5% lên 20% ở v1.99.0)."
+    ],
+    "mastery": {
+      "hasMastery": false,
+      "summary": "Chưa có Rod Mastery riêng (có skin Seabun Scepter).",
+      "skins": [
+        "Seabun Scepter"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Oscar",
+        "multiplier": 6.4,
+        "chance": "20%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Herculean + Overclocked",
+        "Resilient + Steady"
+      ],
+      "moneyEvent": [
+        "Clever + Wise (AFK cày XP cực nhàn)",
+        "Sea Overlord + Sea Prince"
+      ],
+      "afkMacro": [
+        "Clever + Insight",
+        "Herculean + Steady"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Gilded Mariner Trophy / Royal Ocean Scepter",
+      "visualStyleTags": [
+        "Classic Gold Relic",
+        "Clean Silhouette",
+        "Moderate VFX"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Ngoại hình quyền trượng đại dương cổ điển, gọn gàng và dễ nhìn."
+    },
+    "scores": {
+      "bossHunt": 5.8,
+      "moneyEvent": 7.6,
+      "afkMacro": 7.6,
+      "aesthetics": 7.4,
+      "wishValue": 1.0,
+      "overall": 7.0,
+      "tier": "A+"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.5/10",
+      "pros": [
+        "1.35× XP thụ động hoàn toàn — lựa chọn số 1 cho người chơi cắm AFK cày Level từ Lv 250 đến Lv 1000.",
+        "Luck 280%, Lure 95% và +30% Progress Speed cực kỳ vượt trội ở mức giá 2.5M C$.",
+        "Đột biến Oscar 6.4× được buff lên 20% ở v1.99.0 giúp vừa cày XP vừa có C$ ổn."
+      ],
+      "cons": [
+        "Max Kg giới hạn 100,000kg không câu được cá siêu nặng Endgame.",
+        "Control 0.1 và Resilience 20% ở mức trung bình."
+      ],
+      "summary": "Nếu Pinion's Aria là vua cày XP kéo tay, thì Great Rod of Oscar là vua cày XP treo AFK ở giai đoạn Mid-to-Late."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Great_Rod_of_Oscar",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/great-rod-of-oscar.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/a/af/Great_Rod_of_Oscar.png",
+      "youtubeVideoId": "F87ffDC4h1U",
+      "youtubeTitle": "THE GREAT ROD OF OSCAR IS OP... #fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "challengers-rod",
+    "name": "Challenger's Rod",
+    "category": "Mid-to-Late Meta",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Mua tại Challenger's Deep với giá 400,000 C$ (yêu cầu Level 110; đã giảm giá mạnh từ 750k xuống 400k C$ ở v1.99.0). Vĩnh viễn.",
+      "levelRequirement": 110,
+      "wishEligible": true,
+      "wishNote": "Cần Mid-game vĩnh viễn giá chỉ 400k C$ — tuyệt đối không dùng Santa's Wish."
+    },
+    "stats": {
+      "lureSpeed": "95%",
+      "luck": "190%",
+      "control": 0.2,
+      "resilience": "35%",
+      "maxKg": "200,000kg",
+      "lineDistance": "70m",
+      "durability": 0,
+      "specialFlags": [
+        "Progress Speed +25%",
+        "35% Chilled (6x)",
+        "Best Value @ Lv 110"
+      ]
+    },
+    "passives": [
+      "+25% Progress Speed, Lure 95%, Luck 190% (buff mạnh từ 110% ở v1.99.0), Resilience 35% (buff từ 20%).",
+      "35% cơ hội đột biến Chilled (6×) — hiệu năng/giá thành đứng đầu phân khúc dưới 500k C$!"
+    ],
+    "mastery": {
+      "hasMastery": false,
+      "summary": "Chưa có Rod Mastery riêng.",
+      "skins": []
+    },
+    "mutations": [
+      {
+        "name": "Chilled",
+        "multiplier": 6.0,
+        "chance": "35%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Overclocked + Resilient",
+        "Steady + Piercing"
+      ],
+      "moneyEvent": [
+        "Sea Overlord + Sea Prince",
+        "Quantum + Sea Prince"
+      ],
+      "afkMacro": [
+        "Clever + Steady",
+        "Sea Overlord + Resilient"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Deep-Trench Ice Probe / Mariana Expedition Rod",
+      "visualStyleTags": [
+        "Clean Utilitarian",
+        "Ice-Blue Palette",
+        "Zero Clutter"
+      ],
+      "slopRisk": "None",
+      "aestheticNotes": "Ngoại hình thám hiểm rãnh biển sâu gọn nhẹ, tông băng lam dịu mắt, hoàn toàn không có VFX rác."
+    },
+    "scores": {
+      "bossHunt": 6.1,
+      "moneyEvent": 7.4,
+      "afkMacro": 8.5,
+      "aesthetics": 7.4,
+      "wishValue": 0.5,
+      "overall": 7.2,
+      "tier": "A+"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.9/10",
+      "pros": [
+        "Sau bản buff khổng lồ v1.99.0 (giá 400k C$, Luck 190%, Resilience 35%, 35% Chilled 6×), đây là cây cần giá rẻ ngon nhất game ở Lv 110.",
+        "Lure 95% + Control 0.2 + Resilience 35% + +25% PS cắm AFK siêu mượt không cần Hasty.",
+        "Hoàn vốn chỉ sau vài chục phút farm."
+      ],
+      "cons": [
+        "Max Kg 200,000kg không cân được cá Endgame siêu nặng.",
+        "Không có Rod Mastery hay Durability câu Lava."
+      ],
+      "summary": "Cây cần 'best bang-for-buck' số 1 cho người chơi mới bước sang Mid-game năm 2026."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Challenger%27s_Rod",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/challengers-rod.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/1/11/Challenger%27s_Rod.png",
+      "youtubeVideoId": "U6yTflFi1dw",
+      "youtubeTitle": "is the challengers rod worth it in fisch? (challengers rod) #roblox #robloxfisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "heavens-rod",
+    "name": "Heaven's Rod",
+    "category": "Mid-to-Late Meta",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Thu thập 4 mảnh tinh thể tại Northern Expedition và mua tại Glacial Grotto với 800,000 C$ (giảm mạnh từ 1.75M ở v1.99.0, yêu cầu Level 220). Vĩnh viễn.",
+      "levelRequirement": 220,
+      "wishEligible": true,
+      "wishNote": "Cần vĩnh viễn giá 800k C$ — tuyệt đối không dùng Santa's Wish."
+    },
+    "stats": {
+      "lureSpeed": "65%",
+      "luck": "250%",
+      "control": 0.2,
+      "resilience": "30%",
+      "maxKg": "inf",
+      "lineDistance": "70m",
+      "durability": 0,
+      "specialFlags": [
+        "inf Max Kg @ 800k C$",
+        "Progress Speed +20%",
+        "Altitude Y>150 Bonus"
+      ]
+    },
+    "passives": [
+      "35% cơ hội đột biến Heavenly (6×) — tăng thêm +10% (lên 45%!) khi đứng câu ở độ cao Y > 150.",
+      "+20% Progress Speed và Max Kg vô hạn (buff từ 200,000kg lên inf ở v1.99.0!).",
+      "Luck 250% rất mạnh để săn cá hiếm ở giai đoạn Mid-game."
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở ở Lv 300: thưởng Golden Heaven's Rod Skin.",
+      "skins": [
+        "Golden Heaven's Rod"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Heavenly",
+        "multiplier": 6.0,
+        "chance": "35% (45% above Y=150)"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Hasty + Overclocked",
+        "Momentum + Resilient"
+      ],
+      "moneyEvent": [
+        "Hasty + Sea Prince",
+        "Momentum + Sea Prince"
+      ],
+      "afkMacro": [
+        "Hasty + Steady (bắt buộc Hasty vì Lure gốc 65%)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Alpine Celestial Pillar / Frosted Gold Halo",
+      "visualStyleTags": [
+        "Classic Gold-White",
+        "Clean Silhouette",
+        "Minimal VFX"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Ngoại hình biểu tượng của bản cập nhật Northern Expedition: tông vàng-trắng cổ điển, gọn gàng."
+    },
+    "scores": {
+      "bossHunt": 6.3,
+      "moneyEvent": 7.5,
+      "afkMacro": 7.9,
+      "aesthetics": 7.7,
+      "wishValue": 0.8,
+      "overall": 7.2,
+      "tier": "A+"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.4/10",
+      "pros": [
+        "Sau bản buff v1.99.0 (giá giảm còn 800k C$, Max Kg thành vô hạn, Lure tăng lên 65%), Heaven's Rod trở lại thành cần săn cá nặng giá rẻ cực ngon.",
+        "Luck 250%, Control 0.2, Resilience 30% và tới 45% Heavenly (6×) ở vùng cao.",
+        "Có Rod Mastery ở Lv 300."
+      ],
+      "cons": [
+        "Lure gốc 65% vẫn cần Enchant Hasty hoặc mồi tốc độ cao để đạt cắn ngay.",
+        "Tốn thời gian mở khóa 4 tinh thể Northern Expedition."
+      ],
+      "summary": "Cây cần Max Kg vô hạn rẻ và đa dụng hàng đầu mốc Lv 220 trước khi lên Ethereal Prism Rod."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Heaven%27s_Rod",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/heavens-rod.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/8/89/Heaven%27s_Rod.png",
+      "youtubeVideoId": "TkguoFgoXEY",
+      "youtubeTitle": "How To Get HEAVEN'S ROD (ALL CRYSTALS)  In Roblox Fisch...",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "rod-of-the-forgotten-fang",
+    "name": "Rod Of The Forgotten Fang",
+    "category": "Mid-to-Late Meta",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Chế tạo (Crafting) tại Ancient Archives tốn 500,000 C$ + nguyên liệu (giảm yêu cầu từ Level 700 xuống Level 450 ở v1.99.0). Vĩnh viễn.",
+      "levelRequirement": 450,
+      "wishEligible": true,
+      "wishNote": "Cần chế tạo vĩnh viễn ở Lv 450 — không dùng Santa's Wish."
+    },
+    "stats": {
+      "lureSpeed": "80%",
+      "luck": "175%",
+      "control": 0.22,
+      "resilience": "25%",
+      "maxKg": "300,000kg",
+      "lineDistance": "100m",
+      "durability": 0,
+      "specialFlags": [
+        "Disturbance +4",
+        "Megalodon Summon (Every 3 Perfects)",
+        "35% Tidal (7x)"
+      ]
+    },
+    "passives": [
+      "35% cơ hội đột biến Tidal (7× — buff từ 25% lên 35% ở v1.99.0).",
+      "Megalodon Passive: Sau mỗi 3 lần Perfect Catch liên tiếp, triệu hồi Megalodon bắt tặng thêm 1 con cá độ hiếm CAO HƠN mang đột biến Tidal (7×) và tăng +25% đến +50% cân nặng!"
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở ở Lv 750: thưởng Golden Rod Of The Forgotten Fang Skin.",
+      "skins": [
+        "Golden Rod Of The Forgotten Fang"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Tidal",
+        "multiplier": 7.0,
+        "chance": "35% (+100% on Megalodon bonus fish)"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Hasty + Resilient",
+        "Overclocked + Steady"
+      ],
+      "moneyEvent": [
+        "Sea Overlord + Sea Prince",
+        "Hasty + Sea Prince"
+      ],
+      "afkMacro": [
+        "Hasty + Steady"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Ancient Megalodon Jaw / Fossilized Sea Relic",
+      "visualStyleTags": [
+        "Fossil Silhouette",
+        "Megalodon Summon VFX",
+        "Classic Iconic"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Ngoại hình nanh cá mập cổ đại mang tính biểu tượng cao, hiệu ứng gọi Megalodon ngầu và rõ ràng."
+    },
+    "scores": {
+      "bossHunt": 6.2,
+      "moneyEvent": 7.7,
+      "afkMacro": 7.7,
+      "aesthetics": 8.0,
+      "wishValue": 1.2,
+      "overall": 7.3,
+      "tier": "A+"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.3/10",
+      "pros": [
+        "Hạ mốc yêu cầu xuống Level 450 và buff Tidal lên 35% (7×) ở v1.99.0 giúp cây cần huyền thoại này dễ tiếp cận hơn nhiều.",
+        "Nội tại triệu hồi Megalodon mỗi 3 Perfect Catch tặng cá hiếm hơn + tăng 25–50% cân nặng cực kỳ hữu ích khi hoàn thành Bestiary.",
+        "Control 0.22 + Disturbance +4 rất đầm tay."
+      ],
+      "cons": [
+        "Lure gốc 80% và Max Kg 300,000kg vẫn là giới hạn so với dàn Endgame inf Kg.",
+        "Cần giữ chuỗi 3 Perfect Catch để kích Megalodon."
+      ],
+      "summary": "Huyền thoại cổ đại vẫn giữ giá trị rất tốt ở giai đoạn Lv 450–750 nhờ cơ chế gọi Megalodon bắt cá bậc cao."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Rod_Of_The_Forgotten_Fang",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/rod-of-the-forgotten-fang.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/0/09/Rod_Of_The_Forgotten_Fang.png",
+      "youtubeVideoId": "LApLXlAUf_o",
+      "youtubeTitle": "Rod of the forgotten fang is OP #fisch #roblox #robloxfyp",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "no-life-rod",
+    "name": "No-Life Rod",
+    "category": "Mid-to-Late Meta",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Nhận miễn phí tự động khi đạt mốc Level 500 (Regionless Leveling Reward, thưởng 5,000 XP Rod Journal). Vĩnh viễn.",
+      "levelRequirement": 500,
+      "wishEligible": true,
+      "wishNote": "Cần thưởng miễn phí khi đạt Level 500 — TUYỆT ĐỐI không dùng Santa's Wish!"
+    },
+    "stats": {
+      "lureSpeed": "100%",
+      "luck": "105%",
+      "control": 0.28,
+      "resilience": "10%",
+      "maxKg": "inf",
+      "lineDistance": "100m",
+      "durability": 0,
+      "specialFlags": [
+        "Disturbance +2",
+        "1.25x XP Passive",
+        "Progress Speed +25%",
+        "25% Slash Stun",
+        "Free @ Lv 500"
+      ]
+    },
+    "passives": [
+      "Đợt rework v2.0 buff cực mạnh: Control tăng lên 0.28, Lure tăng lên 100%, bổ sung +25% Progress Speed và 1.25× XP từ mọi con cá!",
+      "Slash Passive: 25% cơ hội mỗi lần cá di chuyển chém +6% Progress và Stun cá 0.35 giây.",
+      "50% cơ hội đột biến Hexed (3×) và Max Kg vô hạn."
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở siêu sớm (Lv 30): thưởng Golden No-Life Rod Skin.",
+      "skins": [
+        "Golden No-Life Rod"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Hexed",
+        "multiplier": 3.0,
+        "chance": "50%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Resilient + Piercing",
+        "Mystical + Overclocked"
+      ],
+      "moneyEvent": [
+        "Abyssal + Sea Prince",
+        "Clever + Wise (cày XP miễn phí)"
+      ],
+      "afkMacro": [
+        "Clever + Resilient",
+        "Mystical + Sea Prince"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Crimson Grind Blade / Veteran Level-500 Emblem",
+      "visualStyleTags": [
+        "Classic Red-Black",
+        "Slash VFX",
+        "Clean Silhouette"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Ngoại hình đỏ-đen biểu tượng của cựu binh Fisch, gọn gàng và sắc nét."
+    },
+    "scores": {
+      "bossHunt": 7.0,
+      "moneyEvent": 6.8,
+      "afkMacro": 8.8,
+      "aesthetics": 7.8,
+      "wishValue": 0.5,
+      "overall": 7.5,
+      "tier": "A+"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.8/10",
+      "pros": [
+        "Hoàn toàn miễn phí ở Level 500 nhưng sau bản buff v2.0 có Lure 100%, Control 0.28, +25% PS, 1.25× XP và chém +6% stun 0.35s.",
+        "Treo AFK cực kỳ ngon và ổn định cho người chơi tầm trung.",
+        "Max Kg vô hạn giúp kéo mọi loại cá nặng."
+      ],
+      "cons": [
+        "Luck gốc 105% và Resilience 10% thấp; đột biến Hexed chỉ nhân 3×.",
+        "Cần thay bằng Ethereal Prism / Seraphic / Endgame Rod khi muốn tối ưu C$."
+      ],
+      "summary": "Món quà Level 500 cực kỳ chất lượng sau đợt buff v2.0 — xứng đáng là cầu nối hoàn hảo từ Lv 500 lên Lv 1000."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/No-Life_Rod",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/no-life-rod.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/c/cf/No-Life_Rod.png",
+      "youtubeVideoId": "XYP-VSA-n_k",
+      "youtubeTitle": "No life rod + Hasty = … #roblox #gaming #fisch @Epicz5291",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "poseidon-rod",
+    "name": "Poseidon Rod",
+    "category": "Mid-to-Late Meta",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Mua tại Atlantis với giá 450,000 C$ (giảm từ 700k ở v1.99.0, yêu cầu Level 200). Vĩnh viễn.",
+      "levelRequirement": 200,
+      "wishEligible": true,
+      "wishNote": "Cần Mid-game vĩnh viễn giá 450k C$ — không dùng Santa's Wish."
+    },
+    "stats": {
+      "lureSpeed": "75%",
+      "luck": "165%",
+      "control": 0.2,
+      "resilience": "40%",
+      "maxKg": "inf",
+      "lineDistance": "65m",
+      "durability": 0,
+      "specialFlags": [
+        "inf Max Kg @ 450k C$",
+        "King's Blessing (1.75-2.5x Final Weight)",
+        "25% Cash Rebate"
+      ]
+    },
+    "passives": [
+      "10% cơ hội đột biến King's Blessing (5.5×) đồng thời nhân 1.75× đến 2.50× Final Fish Weight!",
+      "25% cơ hội thưởng nóng thêm 75% giá trị gốc của con cá vừa bắt.",
+      "Max Kg vô hạn, Control 0.2 và Resilience 40% cực kỳ đầm tay ở giá 450k C$."
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở ở Lv 500: thưởng Golden Poseidon Rod Skin.",
+      "skins": [
+        "Golden Poseidon Rod"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "King's Blessing",
+        "multiplier": 5.5,
+        "chance": "10% (1.75-2.5x Final Wt)"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Hasty + Overclocked",
+        "Momentum + Piercing"
+      ],
+      "moneyEvent": [
+        "Hasty + Sea Prince",
+        "Momentum + Sea Prince"
+      ],
+      "afkMacro": [
+        "Hasty + Steady"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Atlantean Trident / Classical Sea King",
+      "visualStyleTags": [
+        "Trident Silhouette",
+        "Minimal VFX",
+        "Clean Nautical"
+      ],
+      "slopRisk": "None",
+      "aestheticNotes": "Đinh ba Poseidon cổ điển, phom dáng mạnh mẽ rõ nét không hiệu ứng dư thừa."
+    },
+    "scores": {
+      "bossHunt": 5.8,
+      "moneyEvent": 7.1,
+      "afkMacro": 8.0,
+      "aesthetics": 7.5,
+      "wishValue": 0.5,
+      "overall": 7.0,
+      "tier": "A+"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.1/10",
+      "pros": [
+        "Một trong những cây cần Max Kg vô hạn rẻ nhất game (450k C$) kèm Resilience 40% và Control 0.2.",
+        "King's Blessing nhân 1.75–2.5× cân nặng cuối + 25% thưởng nóng 75% giá cá gốc rất ổn ở Mid-game.",
+        "Lure Speed được buff lên 75% ở v1.99.0."
+      ],
+      "cons": [
+        "Tỉ lệ King's Blessing chỉ 10% nên phụ thuộc nhân phẩm.",
+        "Lure 75% vẫn cần Hasty/mồi để cắn câu tức thì."
+      ],
+      "summary": "Cây đinh ba cực kỳ đáng tiền ở mốc Level 200 nếu bạn muốn săn cá nặng inf Kg sớm mà không cần cày 4 tinh thể Heaven's Rod."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Poseidon_Rod",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/poseidon-rod.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/5/57/Poseidon_Rod.png",
+      "youtubeVideoId": "4VFz-14igK4",
+      "youtubeTitle": "How to Get The Poseidon Rod in Fisch!",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "zeus-rod",
+    "name": "Zeus Rod",
+    "category": "Mid-to-Late Meta",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Mua tại Atlantis với giá 500,000 C$ (giảm từ 850k ở v1.99.0, yêu cầu Level 250). Vĩnh viễn.",
+      "levelRequirement": 250,
+      "wishEligible": true,
+      "wishNote": "Cần Mid-game vĩnh viễn giá 500k C$ — không dùng Santa's Wish."
+    },
+    "stats": {
+      "lureSpeed": "85%",
+      "luck": "110%",
+      "control": 0.13,
+      "resilience": "20%",
+      "maxKg": "250,000kg",
+      "lineDistance": "70m",
+      "durability": 0,
+      "specialFlags": [
+        "Disturbance +2",
+        "Thunderstorm Pool (+175% Luck)",
+        "90% Electric Shock (5x) in Pool"
+      ]
+    },
+    "passives": [
+      "Mỗi lượt câu có 20% cơ hội triệu hồi Vùng Bão Sét (Thunderstorm Pool): khi thả câu bên trong vùng này nhận ngay +175% Luck (nâng tổng lên 285% Luck!), 90% cơ hội đột biến Electric Shock (5×) và 10% Charred (0.5×)!",
+      "Lure 85% (buff từ 75% ở v1.99.0) cho nhịp farm cực nhanh trong vùng bão sét."
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở siêu sớm (Lv 65): thưởng Golden Zeus Rod Skin.",
+      "skins": [
+        "Golden Zeus Rod"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Electric Shock (in Storm)",
+        "multiplier": 5.0,
+        "chance": "90%"
+      },
+      {
+        "name": "Charred (in Storm)",
+        "multiplier": 0.5,
+        "chance": "10%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Steady + Resilient",
+        "Overclocked + Resilient"
+      ],
+      "moneyEvent": [
+        "Blessed Song + Sea Prince",
+        "Steady + Sea Prince"
+      ],
+      "afkMacro": [
+        "Steady + Sea Prince (cần giữ vị trí thả câu trong vòng bão)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Olympian Lightning Bolt / Atlantis Thunder Staff",
+      "visualStyleTags": [
+        "Lightning Motif",
+        "Thunderstorm Zone",
+        "Clean Silhouette"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Ngoại hình tia sét sắc gọn, vòng bão sét trên mặt nước rõ ràng dễ nhận diện vùng buff."
+    },
+    "scores": {
+      "bossHunt": 5.6,
+      "moneyEvent": 7.9,
+      "afkMacro": 7.3,
+      "aesthetics": 7.4,
+      "wishValue": 0.5,
+      "overall": 7.0,
+      "tier": "A+"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.4/10",
+      "pros": [
+        "Vua farm C$ Mid-game giá 500k C$: 90% Electric Shock (5×) + +175% Luck trong vùng bão sét giúp gom tiền lên Ethereal Prism siêu nhanh.",
+        "Giảm giá xuống 500k C$ và buff Lure lên 85% ở v1.99.0.",
+        "Rod Mastery mở rất sớm (Lv 65)."
+      ],
+      "cons": [
+        "10% Charred (0.5×) và Control 0.13 + Resilience 20% hơi mỏng.",
+        "Khi bão sét hết thời gian phải đợi kích lại (20%/lượt)."
+      ],
+      "summary": "Cỗ máy in tiền Mid-game giá 500k C$ kinh điển của Atlantis — cực kỳ hiệu quả để nhảy thẳng lên Ethereal Prism hoặc Great Rod of Oscar."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Zeus_Rod",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/zeus-rod.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/b/b2/Zeus_Rod.png",
+      "youtubeVideoId": "j07CUK7tbw0",
+      "youtubeTitle": "How to Get the ZEUS ROD in Fisch – Fisch Zeus Rod (Roblox Fish)",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "tempest-rod",
+    "name": "Tempest Rod",
+    "category": "Mid-to-Late Meta",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Mua tại Atlantis với giá chỉ 100,000 C$ (giảm sốc từ 500k xuống 100k C$ ở v1.99.0, yêu cầu Level 120). Vĩnh viễn.",
+      "levelRequirement": 120,
+      "wishEligible": true,
+      "wishNote": "Cần giá rẻ 100k C$ ở Atlantis — tuyệt đối không dùng Santa's Wish."
+    },
+    "stats": {
+      "lureSpeed": "90%",
+      "luck": "120%",
+      "control": 0.15,
+      "resilience": "40%",
+      "maxKg": "120,000kg",
+      "lineDistance": "20m",
+      "durability": 0,
+      "specialFlags": [
+        "Progress Speed +30%",
+        "100k C$ Budget King",
+        "40% Resilience"
+      ]
+    },
+    "passives": [
+      "+30% Progress Speed (được buff gấp đôi từ +15% lên +30% ở v1.99.0!) kết hợp Lure 90% và Resilience 40%.",
+      "10% cơ hội đột biến Electric (2.1×)."
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở ở Lv 100: thưởng Golden Tempest Rod Skin.",
+      "skins": [
+        "Golden Tempest Rod"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Electric",
+        "multiplier": 2.1,
+        "chance": "10%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Steady + Resilient",
+        "Overclocked"
+      ],
+      "moneyEvent": [
+        "Quantum + Sea Prince",
+        "Clever (cày XP tốc độ cao giá rẻ)"
+      ],
+      "afkMacro": [
+        "Clever + Steady",
+        "Quantum + Resilient"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Storm-Current Atlantis Rod / Compact Tidal Gear",
+      "visualStyleTags": [
+        "Compact Silhouette",
+        "Zero Visual Clutter"
+      ],
+      "slopRisk": "None",
+      "aestheticNotes": "Thiết kế nhỏ gọn, giản dị và thực dụng của hệ cần Atlantis."
+    },
+    "scores": {
+      "bossHunt": 5.5,
+      "moneyEvent": 6.2,
+      "afkMacro": 8.2,
+      "aesthetics": 6.9,
+      "wishValue": 0.3,
+      "overall": 6.5,
+      "tier": "A"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.2/10",
+      "pros": [
+        "Giá chỉ 100,000 C$ (sau v1.99.0) mà có Lure 90%, Resilience 40%, Control 0.15 và +30% Progress Speed — quá hời!",
+        "Tốc độ kéo cực nhanh để cày XP sớm hoặc làm bước đệm sang Challenger's / Zeus Rod."
+      ],
+      "cons": [
+        "Dây câu siêu ngắn (20m) và đột biến gốc yếu (10% Electric 2.1×).",
+        "Sớm bị thay thế bởi Challenger's Rod (400k C$) hoặc Ethereal Prism."
+      ],
+      "summary": "Lựa chọn khởi đầu Mid-game rẻ bất ngờ ở mức 100k C$, cực ổn để treo farm nhanh trong giai đoạn chuyển tiếp."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Tempest_Rod",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/tempest-rod.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/9/98/Tempest_Rod.png",
+      "youtubeVideoId": "_L6TrpOQn9U",
+      "youtubeTitle": "How To Get Tempest Rod In Fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "santas-wishkeeper",
+    "name": "Santa's Wishkeeper",
+    "category": "Fischmas 3 & Unique",
+    "obtainability": {
+      "status": "Event Active",
+      "method": "Phần thưởng cuối cùng của chuỗi 14 nhiệm vụ khôi phục Xưởng Santa (North Pole / Santa's Factory, kết thúc bằng Hollyfrost Serpent) trong sự kiện Fischmas 3 (v2.14.0, ra mắt 12/12/2026).",
+      "levelRequirement": 0,
+      "wishEligible": true,
+      "wishNote": "ĐANG MỞ SỰ KIỆN FISCHMAS 3: Tuyệt đối KHÔNG tốn vé Santa's Wish cho cây này — hãy làm chuỗi 14 quest Santa để nhận miễn phí (và mở khóa luôn Wish Ticket +1 lượt Wish thêm!)."
+    },
+    "stats": {
+      "lureSpeed": "125%",
+      "luck": "255%",
+      "control": 0.2,
+      "resilience": "25%",
+      "maxKg": "inf",
+      "lineDistance": "150m",
+      "durability": 0,
+      "specialFlags": [
+        "Fischmas Enchants +50% Stronger",
+        "35% Wonderstruck (8x)",
+        "10% Miraculous",
+        "Gift Sack Rain Passive"
+      ]
+    },
+    "passives": [
+      "Mọi Enchantment thuộc sự kiện Fischmas (Holiday, Northstar, Ribboned và Peppermint) mạnh hơn +50% khi gắn lên cây cần này!",
+      "Đột biến lễ hội siêu ngon: 35% Wonderstruck (8×) và 10% Miraculous (hệ số cộng đồng ghi nhận rất cao, đang tiếp tục xác minh datamine v2.14.2).",
+      "Santa's Gift Sack: Giữ thanh kéo để dồn quà vào túi Santa, sau đó thả ra để tung mưa hộp quà rơi xuống thanh minigame cộng dồn Progress liên tục.",
+      "Cơ chế Progress Speed +10% (Unverified / Community Est. từ bản test v2.14.0)."
+    ],
+    "mastery": {
+      "hasMastery": false,
+      "summary": "Vừa ra mắt ở v2.14.0 (12/12/2026), chưa có Rod Mastery riêng.",
+      "skins": []
+    },
+    "mutations": [
+      {
+        "name": "Wonderstruck",
+        "multiplier": 8.0,
+        "chance": "35%"
+      },
+      {
+        "name": "Miraculous",
+        "multiplier": 10.0,
+        "chance": "10% (Unverified / Community Est.)"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Northstar / Holiday (+50% bonus!) + Overclocked",
+        "Piercing + Resilient"
+      ],
+      "moneyEvent": [
+        "Ribboned / Peppermint (+50% bonus!) + Sea Prince",
+        "Sea Overlord + Sea Prince"
+      ],
+      "afkMacro": [
+        "Holiday + Steady",
+        "Mystical + Sea Prince"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Hollyfrost Serpent-Wrapped Santa Relic / Royal Winter",
+      "visualStyleTags": [
+        "Serpent-Scale Wrap",
+        "Festive Gift Rain VFX",
+        "Holiday Prestige"
+      ],
+      "slopRisk": "Low",
+      "aestheticNotes": "Bọc vảy rồng tuyết Hollyfrost Serpent quanh khung gậy Santa rất có chiều sâu nghệ thuật — sang và gọn hơn hẳn các cần Giáng Sinh đồ chơi lòe loẹt."
+    },
+    "scores": {
+      "bossHunt": 7.9,
+      "moneyEvent": 8.9,
+      "afkMacro": 8.1,
+      "aesthetics": 8.6,
+      "wishValue": 1.5,
+      "overall": 8.4,
+      "tier": "S+"
+    },
+    "communityVerdict": {
+      "approvalRating": "9.1/10",
+      "pros": [
+        "Hoàn toàn miễn phí trong Fischmas 3 (chỉ cần hoàn thành 14 quest xưởng Santa — đồng thời mở khóa bí mật lấy Wish Ticket +1 lượt Wish!).",
+        "Khuếch đại +50% sức mạnh toàn bộ Fischmas Enchants (Holiday, Northstar, Ribboned) giúp farm Peppermints & C$ mùa sự kiện cực bá.",
+        "Chỉ số nền cực đẹp: Lure 125%, Luck 255%, Control 0.2, Resilience 25%, inf Kg, 35% Wonderstruck (8×)."
+      ],
+      "cons": [
+        "Cơ chế giữ-thả túi quà đòi hỏi căn nhịp nếu muốn tối đa tốc độ kéo (dù kéo thường vẫn rất ổn).",
+        "Một vài thông số ẩn (hệ số chính xác của Miraculous) vẫn đang chờ wiki hoàn thiện sau patch v2.14.2."
+      ],
+      "summary": "Ngôi sao số 1 của sự kiện Fischmas 3 (tháng 12/2026)! Hãy ưu tiên làm hết 14 quest Santa ngay lập tức để vừa lấy cây cần hạng S+ này vừa mở khóa Wish Ticket."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Version_2.14.0",
+      "https://fisch.fandom.com/wiki/Santa%27s_wishkeeper"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/santas-wishkeeper.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/7/7a/Santa%27s_Wishkeeper.png",
+      "youtubeVideoId": "C17vF4Ntcbc",
+      "youtubeTitle": "Santa's Wishkeeper Rod  #roblox #fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "krampus-kutter",
+    "name": "Krampus-Kutter",
+    "category": "Fischmas 3 & Unique",
+    "obtainability": {
+      "status": "Event Active",
+      "method": "Mua với giá 10,000 Peppermints trong phòng làm việc tại Santa's Workshop (Fischmas 3 — v2.14.0, yêu cầu Level 650, hoàn thành quest Santa, kéo cần gạt và câu Krampus Kraken).",
+      "levelRequirement": 650,
+      "wishEligible": true,
+      "wishNote": "Đang mở bán bằng 10,000 Peppermints trong Fischmas 3 — KHÔNG dùng vé Santa's Wish."
+    },
+    "stats": {
+      "lureSpeed": "90%",
+      "luck": "250%",
+      "control": 0.1,
+      "resilience": "12%",
+      "maxKg": "inf",
+      "lineDistance": "50m",
+      "durability": 0,
+      "specialFlags": [
+        "40% 2.5x Final Weight",
+        "Dual Slash Stun (5% & 10%)",
+        "Randomize Cast Effect",
+        "Fischmas 3 Event"
+      ]
+    },
+    "passives": [
+      "Gamble Weight: 40% cơ hội nhân 2.5× Final Fish Weight (cực to!), 60% cơ hội nhân 0.8× Final Weight.",
+      "Dual Slash Stun cực mạnh: 38% mỗi 1 giây chém +5% Progress & Stun 0.35s; ĐỒNG THỜI 38% mỗi 2.7 giây chém +10% Progress & Stun 0.35s!",
+      "Đột biến Naughty/Nice: 25% Nice (5.2×) và 25% Naughty (2.5×) cùng hiệu ứng ngẫu nhiên hóa mỗi cú ném câu."
+    ],
+    "mastery": {
+      "hasMastery": false,
+      "summary": "Vừa ra mắt ở v2.14.0 (12/12/2026), chưa có Rod Mastery riêng.",
+      "skins": []
+    },
+    "mutations": [
+      {
+        "name": "Nice",
+        "multiplier": 5.2,
+        "chance": "25%"
+      },
+      {
+        "name": "Naughty",
+        "multiplier": 2.5,
+        "chance": "25%"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Herculean + Overclocked",
+        "Northstar + Resilient"
+      ],
+      "moneyEvent": [
+        "Sea Overlord + Sea Prince",
+        "Ribboned + Greed"
+      ],
+      "afkMacro": [
+        "Herculean + Resilient (Resilience 12% khá mỏng)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Krampus Dark Holiday Cleaver / Folklore Winter Axe",
+      "visualStyleTags": [
+        "Dark Festive Cleaver",
+        "Dual Slash",
+        "Folklore Style"
+      ],
+      "slopRisk": "Medium",
+      "aestheticNotes": "Ngoại hình rìu/dao chặt Krampus khá hầm hố theo phong cách dân gian Giáng Sinh đen tối, nhưng chưa có Custom UI/VFX riêng."
+    },
+    "scores": {
+      "bossHunt": 7.8,
+      "moneyEvent": 7.6,
+      "afkMacro": 5.9,
+      "aesthetics": 7.1,
+      "wishValue": 1.2,
+      "overall": 7.2,
+      "tier": "A+"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.0/10",
+      "pros": [
+        "Bộ chém kép (5% mỗi 1s + 10% mỗi 2.7s kèm stun 0.35s) làm cá gần như bị khống chế liên tục dù chỉ tốn 10,000 Peppermints.",
+        "40% nhân 2.5× Final Weight cho ra những con cá khổng lồ (giá trị kỳ vọng cân nặng 1.48× mỗi lượt!).",
+        "Luck 250%, Max Kg vô hạn."
+      ],
+      "cons": [
+        "Đột biến Naughty (2.5×) & Nice (5.2×) có hệ số trung bình thấp hơn Santa's Wishkeeper hay Northstar Line.",
+        "Resilience 12%, Control 0.1 và dây ngắn 50m."
+      ],
+      "summary": "Món hời cực vui trong shop Peppermints Fischmas 3 nhờ 40% nhân 2.5× cân nặng cuối và bộ chém stun kép rất lực."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Krampus-Kutter",
+      "https://fischipedia.org/wiki/Version_2.14.0"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/krampus-kutter.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/0/00/Krampus-Kutter.png",
+      "youtubeVideoId": "X3juGaCT4Pw",
+      "youtubeTitle": "Showcasing Krampus-Kutter in Fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "candy-cane-clobber",
+    "name": "Candy Cane-Clobber",
+    "category": "Fischmas 3 & Unique",
+    "obtainability": {
+      "status": "Event Active",
+      "method": "Thu thập đủ 6 loại Gumdrop để sửa cầu tại Gingerbread Town và mua với 20,000 Peppermints (Fischmas 3 — v2.14.0).",
+      "levelRequirement": 0,
+      "wishEligible": true,
+      "wishNote": "Đang mua được bằng 20,000 Peppermints trong Fischmas 3 — KHÔNG dùng vé Santa's Wish."
+    },
+    "stats": {
+      "lureSpeed": "150%",
+      "luck": "222%",
+      "control": 0.1,
+      "resilience": "30%",
+      "maxKg": "inf",
+      "lineDistance": "100m",
+      "durability": 0,
+      "specialFlags": [
+        "Disturbance +5",
+        "Candy Axe Slam Mechanic",
+        "50% Candied (7.8x) on Perfect Cast",
+        "Fischmas 3 Event"
+      ]
+    },
+    "passives": [
+      "Đột biến kẹo ngọt: 25% cơ hội áp Candied (7.8×) — tăng gấp đôi lên 50% Candied (7.8×) mỗi khi thực hiện Perfect Cast!",
+      "Candy Axe Slam: Triệu hồi rìu kẹo gậy đập xuống cá mỗi 4–5 giây cộng lượng lớn Progress (tối đa 3 lần trước khi rìu vỡ; khi vỡ cần gom 4 mảnh kẹo trên thanh để hồi lại).",
+      "Lure Speed 150%, Disturbance +5, Max Kg vô hạn và không yêu cầu Level."
+    ],
+    "mastery": {
+      "hasMastery": false,
+      "summary": "Vừa ra mắt ở v2.14.0 (12/12/2026), chưa có Rod Mastery riêng.",
+      "skins": []
+    },
+    "mutations": [
+      {
+        "name": "Candied",
+        "multiplier": 7.8,
+        "chance": "25% (50% on Perfect Cast)"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Herculean + Overclocked",
+        "Northstar + Resilient"
+      ],
+      "moneyEvent": [
+        "Ribboned + Sea Prince",
+        "Sea Overlord + Sea Prince"
+      ],
+      "afkMacro": [
+        "Herculean + Steady (không tối ưu AFK nếu rìu vỡ phải nhặt mảnh)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Oversized Striped Candy Cane War-Hammer / Festive Novelty",
+      "visualStyleTags": [
+        "Candy Hammer",
+        "Bright Red-White",
+        "Novelty Slapstick"
+      ],
+      "slopRisk": "Medium",
+      "aestheticNotes": "Búa kẹo gậy sọc đỏ-trắng bản to mang tính hài hước lễ hội, vui mắt đúng dịp Giáng Sinh nhưng hơi trẻ con/cồng kềnh nếu xét theo chuẩn tối giản."
+    },
+    "scores": {
+      "bossHunt": 7.5,
+      "moneyEvent": 8.1,
+      "afkMacro": 5.6,
+      "aesthetics": 6.6,
+      "wishValue": 1.0,
+      "overall": 7.1,
+      "tier": "A+"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.1/10",
+      "pros": [
+        "50% đột biến Candied (7.8×) ngay khi Perfect Cast kết hợp Lure 150% và Disturbance +5 cày tiền & sự kiện cực ổn.",
+        "Không khóa Level nên người chơi mới cũng có thể sở hữu một cây cần inf Kg cực khỏe ngay trong Fischmas 3."
+      ],
+      "cons": [
+        "Giá 20,000 Peppermints khá chát (đắt nhất shop sự kiện) + cần tìm 6 loại Gumdrop.",
+        "Cơ chế rìu vỡ phải gom 4 mảnh kẹo làm giảm tính ổn định khi cắm AFK."
+      ],
+      "summary": "Cây búa kẹo gậy đắt nhất Fischmas 3 — rất mạnh cho người chơi cấp thấp muốn nhảy cóc thẳng lên cần inf Kg 7.8×."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Version_2.14.0",
+      "https://fisch.fandom.com/wiki/Candy_Cane-Clobber"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/candy-cane-clobber.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/2/21/Candy_Cane-Clobber.png",
+      "youtubeVideoId": "-cP_96c2U5M",
+      "youtubeTitle": "Showcasing Candy Cane-Clobber in Fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "northstar-line",
+    "name": "Northstar Line",
+    "category": "Fischmas 3 & Unique",
+    "obtainability": {
+      "status": "Event Active",
+      "method": "Mua với giá 12,000 Peppermints trong sự kiện Fischmas 3 (v2.14.0, yêu cầu Level 500).",
+      "levelRequirement": 500,
+      "wishEligible": true,
+      "wishNote": "Đang mở bán bằng 12,000 Peppermints trong Fischmas 3 — KHÔNG dùng vé Santa's Wish."
+    },
+    "stats": {
+      "lureSpeed": "99%",
+      "luck": "125%",
+      "control": 0.05,
+      "resilience": "25%",
+      "maxKg": "100,000kg",
+      "lineDistance": "125m",
+      "durability": 0,
+      "specialFlags": [
+        "25%+ Northstar (10x)",
+        "Shining Stars Rain (+4%/star)",
+        "+5% Shiny / +5% Sparkling",
+        "Fischmas 3 Event"
+      ]
+    },
+    "passives": [
+      "25% cơ hội gốc áp đột biến Northstar (10×!), kèm +5% Shiny (1.85×) và +5% Sparkling (1.85×).",
+      "Shining Stars: Mỗi 2–4 giây thả 4–5 ngôi sao sáng rơi xuống cá: mỗi ngôi sao cộng thêm +2% tỉ lệ Northstar (10×), cộng +4% Progress nếu cá nằm trong thanh Control (+2% nếu ngoài thanh)!"
+    ],
+    "mastery": {
+      "hasMastery": false,
+      "summary": "Vừa ra mắt ở v2.14.0 (12/12/2026), chưa có Rod Mastery riêng.",
+      "skins": []
+    },
+    "mutations": [
+      {
+        "name": "Northstar",
+        "multiplier": 10.0,
+        "chance": "25% (+2% per falling star!)"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Herculean + Overclocked",
+        "Northstar + Resilient"
+      ],
+      "moneyEvent": [
+        "Herculean + Sea Prince",
+        "Ribboned + Sea Prince"
+      ],
+      "afkMacro": [
+        "Herculean + Steady (sao ngoài thanh vẫn cộng +2% Progress)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Arctic North Star Compass / Minimalist Starlight Line",
+      "visualStyleTags": [
+        "Starlight VFX",
+        "Clean Arctic Palette",
+        "Refined Minimalism"
+      ],
+      "slopRisk": "None",
+      "aestheticNotes": "Thiết kế ngôi sao Bắc Đẩu tinh tế, gọn gàng với hiệu ứng sao rơi thanh thoát — đẹp chuẩn Anti-Slop nhất trong nhóm cần mua bằng Peppermints."
+    },
+    "scores": {
+      "bossHunt": 6.9,
+      "moneyEvent": 8.4,
+      "afkMacro": 6.7,
+      "aesthetics": 8.5,
+      "wishValue": 1.1,
+      "overall": 7.5,
+      "tier": "A+"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.3/10",
+      "pros": [
+        "Đột biến Northstar nhân tận 10× và tỉ lệ cộng dồn cực cao theo từng ngôi sao rơi (+2%/sao, dễ vượt 40–50%+ ở các con cá kéo lâu).",
+        "4–5 ngôi sao mỗi 2–4s cộng tới +16%–20% Progress mỗi đợt, thậm chí vẫn cộng +2%/sao khi cá lệch khỏi thanh.",
+        "Thẩm mỹ mùa đông rất sạch, không bị rối."
+      ],
+      "cons": [
+        "Control gốc 0.05 nhỏ, Luck 125% khiêm tốn và Max Kg giới hạn 100,000kg.",
+        "Yêu cầu Level 500."
+      ],
+      "summary": "Ẩn số cực ngon giá 12,000 Peppermints ở Fischmas 3 — farm tiền 10× đột biến rất tốt và ngoại hình sao Bắc Đẩu cực sang."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Northstar_Line",
+      "https://fischipedia.org/wiki/Version_2.14.0"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/northstar-line.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/e/e9/Northstar_Line.png",
+      "youtubeVideoId": "ghMsqgL8vMU",
+      "youtubeTitle": "Showcasing Northstar Line in Fisch",
+      "youtubeTimestampSec": 0
+    }
+  },
+  {
+    "id": "dreambreaker",
+    "name": "Dreambreaker",
+    "category": "Fischmas 3 & Unique",
+    "obtainability": {
+      "status": "Obtainable",
+      "method": "Hoàn thành chuỗi nhiệm vụ của The Restless One tại Cultist Lair và mua với 5,000,000 C$ (yêu cầu Level 750, ra mắt v1.57.0). Vĩnh viễn.",
+      "levelRequirement": 750,
+      "wishEligible": true,
+      "wishNote": "Cần vĩnh viễn giá 5M C$ tại Cultist Lair — không nên dùng vé Santa's Wish, hãy tự cày để sở hữu một trong những thiết kế ác mộng độc đáo nhất game."
+    },
+    "stats": {
+      "lureSpeed": "120%",
+      "luck": "215%",
+      "control": 0.23,
+      "resilience": "66%",
+      "maxKg": "inf",
+      "lineDistance": "30m",
+      "durability": 0,
+      "specialFlags": [
+        "Disturbance +4",
+        "Night +50% Wt & 33% Slash",
+        "66% Base Resilience",
+        "Screen-Border Nightmare Mechanic"
+      ]
+    },
+    "passives": [
+      "+15% Progress Speed, Control 0.23, Resilience 66% (rất đầm!) và Lure 120%.",
+      "Ban Ngày (Day): 25% đột biến Distraught (8.5×), nhưng bị phạt -50% Fish Weight.",
+      "Ban Đêm (Night): +50% Fish Weight, 35% Distraught (8.5×), 33% mỗi 0.25s chém +5% Progress & Stun 0.05s (đánh đổi -15% Forced Progress Speed).",
+      "Cơ chế độc nhất: Sau mốc 40% Progress, viền màn hình người chơi khép dần tạo hiệu ứng thị giác ác mộng cực ấn tượng!"
+    ],
+    "mastery": {
+      "hasMastery": true,
+      "summary": "Rod Mastery mở ở Lv 750: thưởng skin Dreamshredder (cũng có skin Aquabriar).",
+      "skins": [
+        "Dreamshredder",
+        "Aquabriar"
+      ]
+    },
+    "mutations": [
+      {
+        "name": "Distraught",
+        "multiplier": 8.5,
+        "chance": "25% (Day) / 35% (Night)"
+      }
+    ],
+    "bestEnchants": {
+      "bossHunt": [
+        "Starforged Spirit + Sanctified",
+        "Overclocked + Piercing"
+      ],
+      "moneyEvent": [
+        "Sea Overlord + Sea Prince (câu Ban Đêm)",
+        "Greed + Sea Prince"
+      ],
+      "afkMacro": [
+        "Sea Overlord + Steady (Control 0.23 + Res 66% cực êm vào Ban Đêm)"
+      ]
+    },
+    "aesthetics": {
+      "theme": "Eldritch Nightmare / Psychological Horror Relic",
+      "visualStyleTags": [
+        "Cultist Gothic",
+        "Screen Vignette Effect",
+        "Restrained Horror VFX"
+      ],
+      "slopRisk": "None",
+      "aestheticNotes": "Ý tưởng thẩm mỹ kinh dị tâm lý cực kỳ sáng tạo (viền màn hình siết lại sau 40% tiến độ), skin Dreamshredder sắc lạnh và hoàn toàn không dùng màu neon rẻ tiền."
+    },
+    "scores": {
+      "bossHunt": 7.6,
+      "moneyEvent": 8.3,
+      "afkMacro": 8.0,
+      "aesthetics": 9.1,
+      "wishValue": 3.1,
+      "overall": 8.1,
+      "tier": "S"
+    },
+    "communityVerdict": {
+      "approvalRating": "8.7/10",
+      "pros": [
+        "Control 0.23 + Resilience 66% + chém 33% mỗi 0.25s ban đêm cho cảm giác kéo cực kỳ đã tay và ổn định.",
+        "Ban Đêm cộng +50% Fish Weight cùng 35% Distraught (8.5×) giúp cày tiền cực khỏe ở mức giá 5M C$.",
+        "Thiết kế & hiệu ứng khép viền màn hình cực kỳ có gu nghệ thuật."
+      ],
+      "cons": [
+        "Ban Ngày bị trừ -50% cân nặng cá, buộc phải tận dụng Sundial Totem giữ Ban Đêm.",
+        "Ban Đêm bị -15% Forced Progress Speed và dây câu khá ngắn (30m)."
+      ],
+      "summary": "Một kiệt tác thiết kế giá 5M C$ tại Cultist Lair — vừa đầm tay, vừa cày tiền ban đêm rất tốt, vừa đứng top đầu về gu thẩm mỹ độc bản."
+    },
+    "sources": [
+      "https://fischipedia.org/wiki/Dreambreaker",
+      "https://fischipedia.org/wiki/Fishing_Rods"
+    ],
+    "lastVerifiedDate": "2026-12-15",
+    "media": {
+      "imageUrl": "assets/rods/dreambreaker.png",
+      "imageFallbackUrl": "https://static.wikitide.net/fischwiki/4/4a/Dreambreaker.png",
+      "youtubeVideoId": "eQStM3233nI",
+      "youtubeTitle": "fisch: the DREAMBREAKER ROD experience... (incident)",
+      "youtubeTimestampSec": 0
+    }
+  }
+]
